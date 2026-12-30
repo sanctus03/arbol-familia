@@ -1,6 +1,7 @@
 // Funciones comunes: personas, parentescos, fechas y textos
 const F = window.FAMILIA, $ = s => document.querySelector(s), P = {};
 F.personas.forEach(p => P[p.id] = p);
+// F.web solo existe en la web de la familia materna, que genera publicar/materna.mjs: en el centro están los tres hermanos y no hay un «yo»
 const RAMAS = { r1: "Abuelo paterno", r2: "Abuela paterna", r3: "Abuelo materno", r4: "Abuela materna" };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const llano = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -28,20 +29,20 @@ const deQuien = p => p.n ? p : hermanos(p).find(h => h.n);
 const rama = p => { const a = deQuien(p); return a && a.n > 1 ? ramaN(a.n) : p.rama || null; };
 const color = r => r ? `var(--${r})` : "var(--tinta)";
 const ANTE = [["", ""], ["Padre", "Madre"], ["Abuelo", "Abuela"], ["Bisabuelo", "Bisabuela"], ["Tatarabuelo", "Tatarabuela"], ["Trastatarabuelo", "Trastatarabuela"]];
-const FILAS = ["Nosotros", "Padres", "Abuelos", "Bisabuelos", "Tatarabuelos", "Trastatarabuelos"];
-const NUM = { 6: "Seis", 7: "Siete", 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince", 16: "Dieciséis", 17: "Diecisiete", 18: "Dieciocho", 19: "Diecinueve", 20: "Veinte", 21: "Veintiuna", 22: "Veintidós", 23: "Veintitrés", 24: "Veinticuatro", 25: "Veinticinco", 26: "Veintiséis", 27: "Veintisiete", 28: "Veintiocho" };
+const FILAS = [F.web ? F.web.centro : "Nosotros", "Padres", "Abuelos", "Bisabuelos", "Tatarabuelos", "Trastatarabuelos"];
+const NUM = { 6: "Seis", 7: "Siete", 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince", 16: "Dieciséis", 17: "Diecisiete", 18: "Dieciocho", 19: "Diecinueve", 20: "Veinte", 21: "Veintiuna", 22: "Veintidós", 23: "Veintitrés", 24: "Veinticuatro", 25: "Veinticinco", 26: "Veintiséis", 27: "Veintisiete", 28: "Veintiocho", 29: "Veintinueve", 30: "Treinta" };
 const nomFila = g => FILAS[g] || `${NUM[g] || g} generaciones atrás`;
 function parentesco(p) {
   const m = p.sexo === "m" ? 1 : 0;
   if (p.sinColocar) return "Parentesco por averiguar";
-  if (p.n === 1) return "Yo";
+  if (p.n === 1) return F.web ? `Un${m ? "a" : "o"} de los ${F.web.centro.toLowerCase()}` : "Yo";
   const lado = n => gen(n) < 2 ? "" : gen(n) === 2 ? (n < 6 ? (m ? " paterna" : " paterno") : (m ? " materna" : " materno")) : `, por la rama ${/Abuela/.test(RAMAS[ramaN(n)]) ? "de la " : "del "}${RAMAS[ramaN(n)].toLowerCase()}`;
   if (p.n) return (gen(p.n) < 6 ? ANTE[gen(p.n)][m] : `Antepasad${m ? "a" : "o"}, ${nomFila(gen(p.n)).toLowerCase()}`) + lado(p.n);
   const h = deQuien(p);
   if (!h) return p.parentesco || "Pariente";
   const g = gen(h.n);
-  if (!g) return m ? "Hermana" : "Hermano";
-  const quien = `, ${m ? "hermana" : "hermano"} ${g === 1 ? (h.n === 2 ? "de mi padre" : "de mi madre") : (h.sexo === "m" ? "de la " : "del ") + ANTE[g][h.sexo === "m" ? 1 : 0].toLowerCase() + lado(h.n).replace(/^ (pa|ma)tern./, h.n < 6 ? (h.sexo === "m" ? " paterna" : " paterno") : (h.sexo === "m" ? " materna" : " materno"))}`;
+  if (!g) return F.web ? parentesco({ ...p, n: 1 }) : m ? "Hermana" : "Hermano";
+  const quien = `, ${m ? "hermana" : "hermano"} ${g === 1 ? (F.web ? "de " + h.nombre : h.n === 2 ? "de mi padre" : "de mi madre") : (h.sexo === "m" ? "de la " : "del ") + ANTE[g][h.sexo === "m" ? 1 : 0].toLowerCase() + lado(h.n).replace(/^ (pa|ma)tern./, h.n < 6 ? (h.sexo === "m" ? " paterna" : " paterno") : (h.sexo === "m" ? " materna" : " materno"))}`;
   return (m ? "Tía" : "Tío") + (g === 1 ? "" : m ? " " + ANTE[g][1].toLowerCase() : " " + ANTE[g][0].toLowerCase()) + quien;
 }
 const MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(" ");

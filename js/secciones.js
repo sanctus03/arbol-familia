@@ -5,19 +5,19 @@ const nacidos = () => F.personas.filter(p => anio(p.nac)).sort((a, b) => anio(a.
 
 function portada() {
   const yo = P[F.yo], viejo = nacidos().find(p => !p.base || p.base[0] !== "sin confirmar");
-  const grupos = {}; F.personas.filter(p => !p.n || p.sinColocar).forEach(p => { const h = deQuien(p); if (h && h.n === 1) return; const k = h ? h.id : /^Prim[oa],/.test(p.parentesco) ? "primos" : "zz"; (grupos[k] ||= []).push(p); });
+  const grupos = {}; F.personas.filter(p => !p.n || p.sinColocar).forEach(p => { const h = deQuien(p); if (h && h.n === 1) return; const k = h ? h.id : /^Prim[oa],|^Hij[oa] de/.test(p.parentesco) ? "primos" : "zz"; (grupos[k] ||= []).push(p); });
   const orden = Object.keys(grupos).sort((a, b) => ((P[a] || {}).n || 999) - ((P[b] || {}).n || 999));
-  const tit = k => k === "primos" ? "Primos" : k === "zz" ? "Otras parejas" : P[k].n < 4 ? `Hermanos de ${P[k].n === 2 ? "mi padre" : "mi madre"}` : `Hermanos ${P[k].sexo === "m" ? "de la" : "del"} ${ANTE[gen(P[k].n)][P[k].sexo === "m" ? 1 : 0].toLowerCase()} <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>`;
+  const tit = k => k === "primos" ? F.web ? F.web.hijos : "Primos" : k === "zz" ? "Otras parejas" : P[k].n < 4 ? F.web ? `Hermanos de <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>` : `Hermanos de ${P[k].n === 2 ? "mi padre" : "mi madre"}` : `Hermanos ${P[k].sexo === "m" ? "de la" : "del"} ${ANTE[gen(P[k].n)][P[k].sexo === "m" ? 1 : 0].toLowerCase()} <span class="${cv(P[k])}">${esc(P[k].nombre)}</span>`;
   $("#arbol").innerHTML = `<div class="portada"><div class="dentro">
     <h1>Familia<br><span class="vivo">${esc(yo.ap1)}<br>${esc(yo.ap2)}</span></h1>
     <p>Somos ${F.personas.filter(p => !p.sinColocar).length} personas repartidas en ${F.lugares.length} lugares. Lo más antiguo que sabemos es de ${viejo.nac.aprox ? "hacia " : ""}${anio(viejo.nac)}${viejo.enlace === "probable" ? ", probablemente" : ""}.</p>
     <div class="mandos"><div class="ramas" role="group" aria-label="Resaltar una rama">${Object.keys(RAMAS).map(r => boton(r, RAMAS[r], false, "data-foco")).join("")}</div>
     <div class="selector" role="group" aria-label="Tipo de árbol"><button data-vista="clasico" aria-pressed="true">Árbol clásico</button><button data-vista="abanico" aria-pressed="false">Abanico</button></div></div></div></div>
-    <div class="aviso" id="aviso" hidden><span>El árbol sigue hacia los lados: deslízalo para verlo entero.</span><button class="pildora irme" id="irme">Ir a mí</button></div>
+    <div class="aviso" id="aviso" hidden><span>El árbol sigue hacia los lados: deslízalo para verlo entero.</span><button class="pildora irme" id="irme">${F.web ? "Ir al centro" : "Ir a mí"}</button></div>
     <p class="mas"><button class="pildora" id="mas" aria-expanded="false">Ver más generaciones</button></p>
     <div class="lienzo" id="lienzo" tabindex="-1"></div>
-    <div class="debajo"><div class="dentro"><button class="masgente" id="masgente" aria-expanded="false" aria-controls="otros">Tíos, primos y otros parientes</button>
-    <div class="otros" id="otros" hidden>${orden.map(k => `<div><h3><span class="punto" style="--c:${color(P[k] ? ramaN(P[k].n) : null)}"></span><span>${tit(k)}</span></h3><ul>${grupos[k].map(p => `<li>${nom(p.id, k === "zz" ? completo(p) : p.nombre)}</li>`).join("")}</ul></div>`).join("")}</div>
+    <div class="debajo"><div class="dentro"><button class="masgente" id="masgente" aria-expanded="false" aria-controls="otros">${F.web ? "Hijos, tíos y otros parientes" : "Tíos, primos y otros parientes"}</button>
+    <div class="otros" id="otros" hidden>${orden.map(k => `<div><h3><span class="punto" style="--c:${color(P[k] ? ramaN(P[k].n) : null)}"></span><span>${tit(k)}</span></h3><ul>${grupos[k].map(p => `<li>${nom(p.id, k === "zz" || (F.web && k === "primos") ? completo(p) : p.nombre)}</li>`).join("")}</ul></div>`).join("")}</div>
     <div class="leyenda">${Object.keys(RAMAS).map(r => `<span><i class="punto" style="--c:${color(r)}"></i>${RAMAS[r]}</span>`).join("")}<span><i class="mues"></i>Confirmado</span><span><i class="mues p"></i>Probable o sin nombre</span><span><i class="mues q">?</i>Faltan sus padres</span><span><svg width="26" height="16" fill="none" stroke="currentColor" stroke-width="1.700">${anillos(13, 8)}</svg>Pareja, con el año de la boda si se sabe</span></div></div></div>`;
 }
 
@@ -75,7 +75,7 @@ function mandoVisor(v) {
 const usa = (p, k) => [(p.base || ["", "familia"])[1], ...Object.values(p.estados || {}).map(e => e[1]), ...["nac", "def", "boda", "oficio"].map(c => (p[c] || {}).fuente)].includes(k);
 function fuentes() {
   const c = Object.entries(F.consultado || {}); if (!c.length) return vacia("fuentes", "Fuentes", "Todavía no hay ninguna.");
-  $("#fuentes").innerHTML = `<div class="dentro"><h2>${F.titulos.fuentes}</h2><p class="entrada">Cada papel, estudio y página que hemos consultado, y qué ha dado. Las direcciones de internet están en la carpeta de notas.</p>${c.map(([t, l]) => `<div class="leido"><h3>${t}</h3><div>${l.map(x => {
+  $("#fuentes").innerHTML = `<div class="dentro"><h2>${F.titulos.fuentes}</h2><p class="entrada">Cada papel, estudio y página que hemos consultado, y qué ha dado.${F.web ? "" : " Las direcciones de internet están en la carpeta de notas."}</p>${c.map(([t, l]) => `<div class="leido"><h3>${t}</h3><div>${l.map(x => {
     const g = F.personas.filter(p => (x.claves || []).some(k => usa(p, k)));
     return `<article><h4${x.quien ? ` class="${cv(P[x.quien])}"` : ""}>${esc(x.titulo)}</h4>${x.autor ? `<small>${esc(x.autor)}</small>` : ""}<p>${rico(x.dio)}</p>${x.doc ? `<p>${x.doc.map(d => botonDoc(d, x.doc.length > 1 ? tituloDoc(d) : "Ver las hojas")).join(", ")}</p>` : ""}${g.length ? `<details><summary>${plural(g.length, "persona se apoya", "personas se apoyan")} en esto</summary><p>${g.map(p => nom(p.id)).join(", ")}</p></details>` : ""}</article>`;
   }).join("")}</div></div>`).join("")}</div>`;
