@@ -379,5 +379,8 @@ FAMILIA.fuentes = {
   luque: "archivo de los condes de Luque, en el Archivo Histórico de la Nobleza",
   consejos: "expedientes de títulos, de órdenes militares y del Real Seminario de Nobles, en el Archivo Histórico Nacional",
   rahmas: "vidas de los Contreras, los Herrasti, los Lasso, los Luque, los Moncada, los duques de Segorbe, los reyes y el primer marqués del Salar en la Real Academia de la Historia",
-  ndb: "Deutsche Biographie, la biografía nacional alemana"
+  ndb: "Deutsche Biographie, la biografía nacional alemana",
+  osuna: "soneto de Quevedo al duque de Osuna y «El gran duque de Osuna y su marina», de Cesáreo Fernández Duro, 1885",
+  montemar: "relaciones impresas de la toma de Orán, 1732, y de la batalla de Bitonto, 1734",
+  palermo: "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899"
 };

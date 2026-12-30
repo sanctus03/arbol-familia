@@ -35,9 +35,9 @@ FAMILIA.anecdotas = {
     {"titulo":"El hijo arzobispo de Fernando el Católico","rama":"r4","texto":"{{fernando-catolico|Fernando el Católico}} tuvo un hijo fuera del matrimonio, {{alonso-aragon|Alonso}}, que llegó a arzobispo de Zaragoza. Alonso también tuvo hijos. Dos bisnietas del rey, {{leonor-guzman|Leonor Ana}} y {{ana-guzman-aragon|Ana}}, son antepasadas nuestras."}
   ],
   "Virreyes y batallas": [
-    {"titulo":"Quevedo, consejero de la casa","rama":"r4","texto":"{{pedro-tellez-iii|Pedro Téllez-Girón}}, el Gran Duque de Osuna, fue virrey de Sicilia y de Nápoles. Su consejero y hombre de confianza era el escritor Francisco de Quevedo. En Venecia lo acusaron de preparar una conjura contra la ciudad. Murió preso."},
-    {"titulo":"Orán y Bitonto","rama":"r4","texto":"{{jose-carrillo|José Carrillo de Albornoz}} dirigió el ejército que tomó Orán en 1732. Dos años después ganó la batalla de Bitonto, en Italia. Gracias a ella, el futuro Carlos III fue rey de Nápoles."},
-    {"titulo":"El último virrey de Sicilia","rama":"r4","texto":"{{carlos-felipe-spinola|Carlos Felipe Spínola}} fue el último virrey de Sicilia de la época española. En 1713 le tocó entregar la isla al duque de Saboya, después de la guerra de Sucesión."}
+    {"titulo":"Quevedo, consejero de la casa","rama":"r4","doc":"osuna-quevedo","texto":"{{pedro-tellez-iii|Pedro Téllez-Girón}}, el Gran Duque de Osuna, fue virrey de Sicilia y de Nápoles. Su consejero y hombre de confianza era el escritor Francisco de Quevedo. En Venecia lo acusaron de preparar una conjura contra la ciudad. Murió preso."},
+    {"titulo":"Orán y Bitonto","rama":"r4","doc":["oran-1732","bitonto-1734"],"texto":"{{jose-carrillo|José Carrillo de Albornoz}} dirigió el ejército que tomó Orán en 1732. Dos años después ganó la batalla de Bitonto, en Italia. Gracias a ella, el futuro Carlos III fue rey de Nápoles."},
+    {"titulo":"El último virrey de Sicilia","rama":"r4","doc":"palermo-1713","texto":"{{carlos-felipe-spinola|Carlos Felipe Spínola}} fue el último virrey de Sicilia de la época española. En 1713 le tocó entregar la isla al duque de Saboya, después de la guerra de Sucesión."}
   ],
   "Palacios y leyendas": [
     {"titulo":"La Casa de Pilatos","rama":"r4","doc":"medinaceli","texto":"El palacio más famoso de Sevilla fue de la familia. {{ana-maria-ribera|Ana María Enríquez de Ribera}} lo heredó en 1639 y con ella pasó a los duques de Medinaceli. Era bisnieta de {{juana-cortes|Juana Cortés}}."},
