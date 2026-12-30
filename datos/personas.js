@@ -369,6 +369,7 @@ FAMILIA.fuentes = {
   isora: "«Doña María Hernández Jorge (1839-1891)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Guía de Isora",
   isoranos: "artículos de Octavio Rodríguez Delgado sobre José y Vicente González Hernández y Miguel Hernández Jorge, con las partidas de la parroquia de Guía de Isora",
   jorge: "«Don José Jorge Acevedo (1772-1834)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Adeje",
+  municipalismo: "«Los orígenes del municipalismo en Adeje», de Carmen Rosa Pérez Barrios, Ayuntamiento de Adeje, 2022, con papeles del Archivo Municipal de Adeje",
   bodacanaria: "El Progreso, de Santa Cruz de Tenerife, 15 de agosto de 1913, página 2, y Diario de la Marina, de La Habana, 26 de septiembre de 1913, página 4",
   prensa1918: "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918, página 1",
   castilla: "La Voz de Castilla, de Burgos, 6 de octubre de 1953, página 2",

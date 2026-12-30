@@ -26,6 +26,7 @@ FAMILIA.consultado = {
     { titulo: "El Progreso y La Gaceta de Tenerife, 1924 y 1926", dio: "Cuándo nacieron {{victor-mora-gonzalez|Víctor}} y {{dalmacia-victoria-mora-gonzalez|Dalmacia Victoria}}, y la primera comunión de {{santiago-mora|Santiago Mora}}.", claves: ["registro1924", "gaceta1926"], doc: ["registro-1924", "comunion-1926"] },
     { titulo: "«Doña María Hernández Jorge», de Octavio Rodríguez Delgado", dio: "La vida de la maestra de Guía de Isora, {{maria-catalina-hernandez|María}}, su boda con {{agustin-gonzalez|Agustín}} y sus siete hijos, entre ellos una Dalmacia.", claves: ["isora"], doc: ["maestra-isora"] },
     { titulo: "Más artículos de Octavio Rodríguez Delgado sobre Guía de Isora y Adeje", dio: "Los hermanos, los abuelos y los bisabuelos de {{dalmacia-gonzalez|Dalmacia}}, hasta los padres del albañil {{pedro-jorge-castellano|Pedro Jorge}}. Citan las partidas.", claves: ["isoranos", "jorge"], doc: ["familia-isora"] },
+    { titulo: "«Los orígenes del municipalismo en Adeje», de Carmen Rosa Pérez Barrios", dio: "Los años en que {{jose-jorge-acevedo|José Jorge Acevedo}} fue alcalde y secretario de Adeje. Usa los papeles del Archivo Municipal.", claves: ["municipalismo"], doc: ["alcalde-adeje"] },
     { titulo: "El Progreso, de Tenerife, y Diario de la Marina, de La Habana, 1913", dio: "Otras dos noticias de la boda de {{miguel-mora|Miguel}} y {{dalmacia-gonzalez|Dalmacia}}.", claves: ["bodacanaria"], doc: ["boda-1913"] },
     { titulo: "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918", dio: "La muerte de un Agustín González Hernández que puede ser {{agustin-gonzalez|Agustín}}.", claves: ["prensa1918"], doc: ["agustin-1918"] },
     { titulo: "La Voz de Castilla, de Burgos, 6 de octubre de 1953", dio: "El permiso para la boda de {{santiago-mora|Santiago Mora}} y {{concepcion-velarde|Concepción Velarde}}.", claves: ["castilla"], doc: ["licencia-1953"] },
@@ -86,6 +87,11 @@ FAMILIA.consultado = {
     { titulo: "Bilbao, 18 de julio de 1936", autor: "José Manuel Azcona y Julen Lezamiz", dio: "Habla de otro Velarde, Alejandro. No consta que sea pariente." },
     { titulo: "Los gobiernos civiles en la primavera de 1936, en Asturias", autor: "Revista Hispania, 2023", dio: "Sirve para entender la época. No nombra a {{angel-velarde|Ángel}}." },
     { titulo: "Listas de gobernadores civiles de Wikipedia", dio: "Las de Guipúzcoa, León, Palencia y Vizcaya, para comprobar los cargos de {{angel-velarde|Ángel}}." },
-    { titulo: "Inventario de Dacio Darias Padrón", dio: "Papeles antiguos de Canarias. Ninguno es de los nuestros." }
+    { titulo: "Inventario de Dacio Darias Padrón", dio: "Papeles antiguos de Canarias. Ninguno es de los nuestros." },
+    { titulo: "El mencey de Adeje y sus descendientes", autor: "Buenaventura Bonnet, 1939", dio: "Los hijos del último rey guanche de Adeje. No nombra a los nuestros." },
+    { titulo: "El rey don Diego de Adexe y su familia", autor: "Leopoldo de la Rosa", dio: "Más sobre ese rey y sus descendientes. No nombra a los nuestros." },
+    { titulo: "Árbol genealógico de la Familia Real indígena de Tenerife", dio: "Salen familias Martel y Acevedo, pero de otros pueblos. No hay enlace con los nuestros." },
+    { titulo: "Los guanches en Guía de Isora", autor: "Ayuntamiento de Guía de Isora, 2007", dio: "Trata de los restos antiguos del pueblo. No habla de familias." },
+    { titulo: "Directorio de la Casa Fuerte de Adeje", autor: "Transcrito por Gloria Fumero, 2003", dio: "Las normas de la hacienda del marqués. Solo hemos mirado una parte. No hemos visto a los nuestros." }
   ]
 };
