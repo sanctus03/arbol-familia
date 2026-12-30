@@ -369,6 +369,8 @@ FAMILIA.fuentes = {
   logrono: "La Rioja y Nueva Rioja, de Logroño: noticias, esquelas y registro civil de 1904, 1922, 1939, 1940 y 1952",
   nuevarioja: "Nueva Rioja, de Logroño, noticias de 1946, 1948, 1949, 1953 y 1973",
   burgos1972: "Diario de Burgos, 12 de junio de 1971 y 8 de enero de 1972, página 10",
+  reyes: "«Para casar con lustre i conveniencias», de Eulalio de los Reyes López, revista Historia y Genealogía, 2025",
+  gomera: "hojas de servicio de las Milicias de La Gomera, 1786, en el Archivo General de Simancas",
   basemed: "base genealógica de la Fundación Casa Ducal de Medinaceli",
   necrologio: "«Necrologio nobiliario madrileño del siglo XVIII», de José Miguel de Mayoralgo, revista Hidalguía, 2016 y 2017, con las partidas de entierro",
   nobleza: "fichas y papeles de los Santa Cruz, los Montemar y los Waldstein en el Archivo Histórico de la Nobleza",
