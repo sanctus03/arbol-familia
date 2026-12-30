@@ -173,7 +173,7 @@
     ["luz-fernandez", "María de la Luz", "m", "Fernández García", "", "jose-maria-trujillo", "", "", { historia: "Un árbol añade los apellidos Llarena y Carrasco." }],
     ["francisco-grasso", "Francisco", "h", "Grasso", "", "ana-borsone", "", "", { lugares: ["hermigua"], historia: "Un periódico de 1837 nombra a un Francisco Grasso con tierras en Hermigua. El nombre, el pueblo y la época encajan. Falta el papel que diga que era el padre de {{emilia-grasso|Emilia}}.", estados: { "Hermigua en 1837": ["probable", "atlante"] } }],
     ["ana-borsone", "Ana", "m", "Borsone", "", "francisco-grasso", "", "", { historia: "Otro árbol la llama Ana Bruzón." }],
-    ["maria-catalina-hernandez", "María Catalina", "m", "Hernández", "", "agustin-gonzalez"]
+    ["maria-catalina-hernandez", "María Claudina", "m", "Hernández", "Jorge", "agustin-gonzalez", "", "", { base: ["probable", "isora"], nac: { fecha: "1839-10-29", lugar: "guiaisora" }, def: { fecha: "1891-10-23", lugar: "guiaisora" }, boda: { fecha: "1861", lugar: "guiaisora" }, oficio: { texto: "Maestra de la escuela de niñas de Guía de Isora durante 25 años" }, historia: "Fue la primera maestra nacida en Guía de Isora. Empezó en Adeje en 1863 y desde 1866 llevó la escuela de niñas de su pueblo. En 1882 el Ayuntamiento le debía 1.464 pesetas y media. Tuvo siete hijos. Murió de tuberculosis. Dos árboles la llaman María Catalina; el estudio que cita su bautismo dice María Claudina de la Luz." }]
   ]);
 
   const DOC = "confirmado por documento", WI = { estado: "probable", fuente: "wikipedia" };
