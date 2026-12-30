@@ -386,5 +386,7 @@ FAMILIA.fuentes = {
   montemar: "relaciones impresas de la toma de Orán, 1732, y de la batalla de Bitonto, 1734",
   palermo: "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899",
   pulgar: "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, 1834",
-  abarca: "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684"
+  abarca: "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684",
+  comillas: "«Un pezzo di Roma a Madrid», de Henar Pizarro Llorente, Universidad Pontificia Comillas, 2014",
+  cardenales: "«The Cardinals of the Holy Roman Church», de Salvador Miranda"
 };
