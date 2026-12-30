@@ -30,8 +30,8 @@ FAMILIA.anecdotas = {
   ],
   "Reyes y conquistadores": [
     {"titulo":"Descendientes de Hernán Cortés","rama":"r4","doc":"cortes","texto":"{{hernan-cortes|Hernán Cortés}}, el conquistador de México, es antepasado nuestro. Bajamos de su hija {{juana-cortes|Juana}} por dos ramas: los duques de Osuna y los de Medinaceli. Cada paso tiene su documento. En 1574 su viuda firmó una carta en la que llama «mi nieta» a {{catalina-ribera|Catalina}}, de quien también descendemos."},
-    {"titulo":"Sangre de reyes","rama":"r4","doc":"reyes-castilla","texto":"Descendemos de los reyes de Castilla, y no es una leyenda. {{catalina-aragon|Catalina de Aragón}} era descendiente de Juan I de Castilla, y en esa línea están también Alfonso X el Sabio y Fernando III el Santo. Es menos raro de lo que parece: a tantas generaciones, hay muchísima gente que baja de los mismos reyes."},
-    {"titulo":"El Infante Fortuna","rama":"r4","doc":"reyes-castilla","texto":"Un antepasado de {{catalina-aragon|Catalina de Aragón}} se llamaba Enrique y le decían el Infante Fortuna, por todo lo que le pasó. Nació cuando su padre ya había muerto, estuvo preso en Barcelona, se escapó y volvió a la guerra. Era primo hermano de Fernando el Católico."}
+    {"titulo":"Sangre de reyes","rama":"r4","doc":"reyes-castilla","texto":"Descendemos de los reyes de Castilla, y no es una leyenda. {{catalina-aragon|Catalina de Aragón}} era descendiente de {{juan-i-castilla|Juan I de Castilla}}, y en esa línea están también Alfonso X el Sabio y Fernando III el Santo. Es menos raro de lo que parece: a tantas generaciones, hay muchísima gente que baja de los mismos reyes."},
+    {"titulo":"El Infante Fortuna","rama":"r4","doc":"reyes-castilla","texto":"Un antepasado de {{catalina-aragon|Catalina de Aragón}} se llamaba {{infante-fortuna|Enrique}} y le decían el Infante Fortuna, por todo lo que le pasó. Nació cuando su padre ya había muerto, estuvo preso en Barcelona, se escapó y volvió a la guerra. Era primo hermano de Fernando el Católico."}
   ],
   "Virreyes y batallas": [
     {"titulo":"Quevedo, consejero de la casa","rama":"r4","texto":"{{pedro-tellez-iii|Pedro Téllez-Girón}}, el Gran Duque de Osuna, fue virrey de Sicilia y de Nápoles. Su consejero y hombre de confianza era el escritor Francisco de Quevedo. En Venecia lo acusaron de preparar una conjura contra la ciudad. Murió preso."},
@@ -40,7 +40,7 @@ FAMILIA.anecdotas = {
   ],
   "Palacios y leyendas": [
     {"titulo":"La Casa de Pilatos","rama":"r4","doc":"medinaceli","texto":"El palacio más famoso de Sevilla fue de la familia. {{ana-maria-ribera|Ana María Enríquez de Ribera}} lo heredó en 1639 y con ella pasó a los duques de Medinaceli. Era bisnieta de {{juana-cortes|Juana Cortés}}."},
-    {"titulo":"El avemaría de Granada","rama":"r3","texto":"Una noche de 1490, Hernán Pérez del Pulgar entró con unos pocos hombres en la Granada mora y dejó un avemaría en la mezquita mayor. Lo llamaron el de las Hazañas. La Academia de la Historia dice que de él venían los marqueses del Salar, como {{fernando-pulgar-echevarria|Fernando}}. Es probable que descendamos de él, pero nos faltan generaciones por comprobar."},
+    {"titulo":"El avemaría de Granada","rama":"r3","texto":"Una noche de 1490, Hernán Pérez del Pulgar entró con unos pocos hombres en la Granada mora y dejó un avemaría en la mezquita mayor. Lo llamaron el de las Hazañas. La Academia de la Historia dice que de él venían los marqueses del Salar. El primero fue {{juan-fernando-pulgar|Juan Fernando}}. Es probable que descendamos de él, pero nos faltan generaciones por comprobar."},
     {"titulo":"Memorias de una superviviente","rama":"r3","doc":"villacis-antiguos","texto":"{{leonor-lopez-cordoba|Leonor López de Córdoba}} contó su vida ante notario hacia 1400. Es una de las primeras autobiografías en castellano. Su padre había defendido al rey Pedro I, y {{enrique-ii|Enrique II}} hundió a la familia. No está probado que descendamos de ella."}
   ]
 };

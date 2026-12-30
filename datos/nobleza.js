@@ -5,7 +5,7 @@ FAMILIA.nobleza = {
   r2: [],
   r3: [
     { titulo: "Conde de Pozo Ancho del Rey", quien: ["alonso-coello-contreras"], nota: "{{alonso-coello-contreras|Alonso}} fue el primero." },
-    { titulo: "Marqués del Salar", quien: ["fernando-pulgar-ruiz", "fernando-pulgar-varo", "fernando-pulgar-velazquez", "fernando-pulgar-cordoba", "fernando-pulgar-echevarria"] },
+    { titulo: "Marqués del Salar", quien: ["fernando-pulgar-ruiz", "fernando-pulgar-varo", "fernando-pulgar-velazquez", "fernando-pulgar-cordoba", "fernando-pulgar-echevarria", "juan-fernando-pulgar"], nota: "{{juan-fernando-pulgar|Juan Fernando}} fue el primero, en 1693." },
     { titulo: "Marqués de Pozoblanco", quien: ["joaquina-varo"], nota: "Llegó a la familia por {{joaquina-varo|Joaquina}}." },
     { titulo: "Conde de Luque", quien: ["cristobal-cordoba-barradas", "francisco-paula-cordoba", "vicenta-venegas", "rodrigo-venegas", "egas-venegas"], nota: "{{egas-venegas|Egas}} fue el primero, en 1624." },
     { titulo: "Marqués de Algarinejo", quien: ["cristobal-cordoba-barradas", "francisco-paula-cordoba", "cristobal-cordoba-ordonez", "juan-andres-cordoba", "luis-cordoba-coronel", "juan-cordoba-lison"], nota: "{{juan-cordoba-lison|Juan}} fue el primero, en 1689." },
@@ -81,7 +81,11 @@ FAMILIA.nobleza = {
     { titulo: "Conde de Castellar", quien: ["ana-catalina-cueva"] },
     { titulo: "Marqués de Priego y duque de Feria", quien: ["luis-mauricio-cordoba"] },
     { titulo: "Marqués de los Balbases", quien: ["carlos-felipe-spinola"] },
-    { titulo: "Duque de Segorbe y de Cardona", quien: ["catalina-aragon"] },
+    { titulo: "Duque de Segorbe y de Cardona", quien: ["catalina-aragon", "luis-ramon-segorbe", "enrique-segorbe", "juana-segorbe"] },
+    { titulo: "Duque de Segorbe", quien: ["alfonso-segorbe", "infante-fortuna"], nota: "{{infante-fortuna|Enrique}} fue el primero." },
+    { titulo: "Conde de Prades", quien: ["luis-ramon-prades"] },
+    { titulo: "Rey de Aragón", quien: ["fernando-i-aragon"] },
+    { titulo: "Rey de Castilla", quien: ["juan-i-castilla", "enrique-ii"] },
     { titulo: "Ungo", quien: ["casilda-velasco"], senorio: true }
   ]
 };

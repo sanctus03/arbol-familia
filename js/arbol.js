@@ -1,5 +1,6 @@
 // Dibuja el árbol clásico y el abanico
-const maxGen = () => gen(A.length - 1);
+// La última fila con alguien que no salga ya en otra (los que se repiten no se dibujan dos veces)
+const maxGen = () => { let g = gen(A.length - 1); while (g > 1 && !parejas(g).some(n => !repe(n))) g--; return g; };
 // El árbol clásico se abre plegado en estas generaciones; el botón enseña las demás
 const PLEGADO = 8; let entero = false;
 // Pareja (o padre o madre sin pareja conocida) que ya sale en otro sitio del árbol: devuelve su número en ese otro sitio
@@ -78,7 +79,7 @@ function clasico(cont, anima) {
       [0, 1].forEach(i => {
         const n = c.n + i, x = X[n]; cajas += pintaMitad(A[n], n, x - c.w / 2, Y[g], c.w, alto[g], g, i ? "der" : "izq");
         if (A[n] && !A[2 * n] && !A[2 * n + 1]) sellos += `<g class="falta ${clases([ramaN(n)])}" style="--c:${color(ramaN(n))}"><path class="hilo" stroke-width="2" d="M${x} ${Y[g] - 14}V${Y[g]}"/><circle cx="${x}" cy="${Y[g] - 28}" r="14"/><text x="${x}" y="${Y[g] - 23}" text-anchor="middle" font-size="15">?</text></g>`;
-        else if (A[n] && g === G) sellos += `<g class="falta sigue ${clases([ramaN(n)])}" data-sigue="${n}" tabindex="0" role="button" aria-label="Ver los antepasados de ${esc(A[n].nombre)}" style="--c:${color(ramaN(n))}"><path class="hilo" stroke-width="2" d="M${x} ${Y[g] - 14}V${Y[g]}"/><circle cx="${x}" cy="${Y[g] - 28}" r="14"/><text x="${x}" y="${Y[g] - 23}" text-anchor="middle" font-size="15">+</text></g>`;
+        else if (A[n] && g === G && !(entero && repe(2 * n))) sellos += `<g class="falta sigue ${clases([ramaN(n)])}" data-sigue="${n}" tabindex="0" role="button" aria-label="Ver los antepasados de ${esc(A[n].nombre)}" style="--c:${color(ramaN(n))}"><path class="hilo" stroke-width="2" d="M${x} ${Y[g] - 14}V${Y[g]}"/><circle cx="${x}" cy="${Y[g] - 28}" r="14"/><text x="${x}" y="${Y[g] - 23}" text-anchor="middle" font-size="15">+</text></g>`;
         else if (A[n] && repe(2 * n) && gen(repe(2 * n)) !== g + 1) { // sus padres están dibujados en otra fila: se va a ellos con un botón
           const r = repe(2 * n), v = A[r] ? r : r + 1;
           sellos += `<g class="falta sigue ${clases([ramaN(n)])}" data-sigue="${v}" tabindex="0" role="button" aria-label="Ir a los padres de ${esc(A[n].nombre)}, que ya salen en otra fila" style="--c:${color(ramaN(n))}"><path class="hilo" stroke-width="2" d="M${x} ${Y[g] - 14}V${Y[g]}"/><rect x="${x - 52}" y="${Y[g] - 40}" width="104" height="26" rx="13"/><text x="${x}" y="${Y[g] - 22}" text-anchor="middle" font-size="14">Ver padres</text></g>`;
