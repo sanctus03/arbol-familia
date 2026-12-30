@@ -92,6 +92,10 @@ FAMILIA.consultado = {
     { titulo: "El rey don Diego de Adexe y su familia", autor: "Leopoldo de la Rosa", dio: "Más sobre ese rey y sus descendientes. No nombra a los nuestros." },
     { titulo: "Árbol genealógico de la Familia Real indígena de Tenerife", dio: "Salen familias Martel y Acevedo, pero de otros pueblos. No hay enlace con los nuestros." },
     { titulo: "Los guanches en Guía de Isora", autor: "Ayuntamiento de Guía de Isora, 2007", dio: "Trata de los restos antiguos del pueblo. No habla de familias." },
-    { titulo: "Directorio de la Casa Fuerte de Adeje", autor: "Transcrito por Gloria Fumero, 2003", dio: "Las normas de la hacienda del marqués. Solo hemos mirado una parte. No hemos visto a los nuestros." }
+    { titulo: "Directorio de la Casa Fuerte de Adeje", autor: "Transcrito por Gloria Fumero, 2003", dio: "Las normas de la hacienda del marqués. Solo hemos mirado una parte. No hemos visto a los nuestros." },
+    { titulo: "Nobleza, hidalguía, profesiones y oficios en la Montaña", autor: "Tomás Maza Solano, tomo 2", dio: "El padrón de 1752, casa por casa. En Liébana hay Velarde nobles en Lomeña. En Vada, ninguno. No hay enlace probado con los nuestros." },
+    { titulo: "Los antecesores de Don Pedro de Velarde", autor: "Carmen González Echegaray, 1970", dio: "La familia del héroe del Dos de Mayo. No nombra Vada ni a los nuestros." },
+    { titulo: "La familia inmediata del héroe del Dos de Mayo", autor: "Javier Gómez de Olea, 2008", dio: "Sus padres, tíos y hermanos. Dice que murió soltero." },
+    { titulo: "Escudos de Cantabria, tomo 5", autor: "Carmen González Echegaray", dio: "Habla de un escudo de la familia Lama que vino de Vada, de la casa de Velarde." }
   ]
 };

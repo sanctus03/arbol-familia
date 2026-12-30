@@ -47,7 +47,7 @@ FAMILIA.plan = {
   "francisca-ruiz": { donde: "Córdoba: archivo diocesano", paso: "Buscar su partida de bautismo y a sus padres." },
   "angel-velarde-alonso": { donde: "Archivo diocesano de Santander: libros de bautismo de Vada, hacia 1853", paso: "Buscar su bautismo. Diría si {{mateo-velarde|Mateo}} era su padre." },
   "juliana-garcia": { donde: "Archivo diocesano de Palencia", paso: "Buscar su boda con {{angel-velarde-alonso|Ángel}}, que suele decir de qué pueblo era cada uno." },
-  "mateo-velarde": { donde: "Archivo Histórico Provincial de Cantabria y archivo diocesano de Santander", paso: "Buscar su expediente de maestro, su bautismo y su boda." },
+  "mateo-velarde": { donde: "Archivo Histórico Provincial de Cantabria y archivo diocesano de Santander", paso: "Buscar su expediente de maestro, su bautismo y su boda. Si no sale en Vada, mirar en Lomeña: en 1752 había allí cuatro casas de Velarde, todas nobles." },
   "inocencia-alonso": { donde: "Archivo diocesano de Santander: libros de Vada", paso: "Buscar su entierro, del 25 de junio de 1894. Diría su segundo apellido y sus padres." },
   "juan-garcia": { donde: "Palencia: archivo diocesano", paso: "Buscar los bautismos de sus hijas Fernanda, hacia 1855, y {{juliana-garcia|Juliana}}." },
   "marta-martin": { donde: "Registro civil de Palencia", paso: "Pedir su partida de defunción, del 26 de septiembre de 1897. Diría dónde nació y quiénes eran sus padres." },
