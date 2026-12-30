@@ -382,5 +382,7 @@ FAMILIA.fuentes = {
   ndb: "Deutsche Biographie, la biografía nacional alemana",
   osuna: "soneto de Quevedo al duque de Osuna y «El gran duque de Osuna y su marina», de Cesáreo Fernández Duro, 1885",
   montemar: "relaciones impresas de la toma de Orán, 1732, y de la batalla de Bitonto, 1734",
-  palermo: "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899"
+  palermo: "«Dell'ingresso e dimora di Vittorio Amedeo II di Savoia in Palermo», de Antonino Mango di Casalgerardo, 1899",
+  pulgar: "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, 1834",
+  abarca: "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684"
 };
