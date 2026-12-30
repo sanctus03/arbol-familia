@@ -376,6 +376,6 @@ FAMILIA.fuentes = {
   nobleza: "fichas y papeles de los Santa Cruz, los Montemar y los Waldstein en el Archivo Histórico de la Nobleza",
   luque: "archivo de los condes de Luque, en el Archivo Histórico de la Nobleza",
   consejos: "expedientes de títulos, de órdenes militares y del Real Seminario de Nobles, en el Archivo Histórico Nacional",
-  rahmas: "vidas de los Contreras, los Herrasti, los Lasso, los Luque y los Moncada en la Real Academia de la Historia",
+  rahmas: "vidas de los Contreras, los Herrasti, los Lasso, los Luque, los Moncada y los duques de Segorbe en la Real Academia de la Historia",
   ndb: "Deutsche Biographie, la biografía nacional alemana"
 };

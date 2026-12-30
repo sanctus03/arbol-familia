@@ -20,7 +20,7 @@ FAMILIA.nobleza = {
     { titulo: "Conde de Peñaflor", quien: ["pedro-villacis-conde", "francisco-villacis-conde"], nota: "{{francisco-villacis-conde|Francisco}} fue el primero." },
     { titulo: "Conde de Arcos", quien: ["juan-ponce-arcos"] },
     { titulo: "Conde de Niebla", quien: ["juan-alonso-niebla"] },
-    { titulo: "Rey de Castilla", quien: ["enrique-ii"], nota: "No está probado que descendamos de él." },
+    { titulo: "Rey de Castilla", quien: ["enrique-ii"], nota: "Por esta rama no está probado. Por {{catalina-aragon|Catalina de Aragón}}, del lado de los Medinaceli, sí descendemos de él." },
     { titulo: "Pozo Ancho, en Jaén", quien: ["jose-ignacio-coello-ramirez", "alonso-coello-arquellada"], senorio: true },
     { titulo: "Padul, en Granada", quien: ["antonio-perez-herrasti", "juan-dios-herrasti"], senorio: true },
     { titulo: "Domingo Pérez, en Granada", quien: ["antonio-herrasti-viedma", "juan-francisco-herrasti", "andres-faustino-herrasti", "juan-manuel-herrasti", "andres-herrasti-alcocer", "juan-herrasti-maldonado", "andres-herrasti-gadea", "juan-herrasti-vera"], senorio: true },
