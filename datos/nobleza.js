@@ -84,8 +84,14 @@ FAMILIA.nobleza = {
     { titulo: "Duque de Segorbe y de Cardona", quien: ["catalina-aragon", "luis-ramon-segorbe", "enrique-segorbe", "juana-segorbe"] },
     { titulo: "Duque de Segorbe", quien: ["alfonso-segorbe", "infante-fortuna"], nota: "{{infante-fortuna|Enrique}} fue el primero." },
     { titulo: "Conde de Prades", quien: ["luis-ramon-prades"] },
-    { titulo: "Rey de Aragón", quien: ["fernando-i-aragon"] },
-    { titulo: "Rey de Castilla", quien: ["juan-i-castilla", "enrique-ii"] },
+    { titulo: "Rey de Aragón", quien: ["fernando-i-aragon", "jaime-i"] },
+    { titulo: "Rey de Castilla", quien: ["juan-i-castilla", "enrique-ii", "alfonso-xi", "fernando-iv", "sancho-iv", "alfonso-x", "fernando-iii"] },
+    { titulo: "Rey de Portugal", quien: ["dionis-portugal"] },
+    { titulo: "Duquesa de Lerma", quien: ["mariana-sandoval"] },
+    { titulo: "Duquesa de Cardona", quien: ["juana-cardona"] },
+    { titulo: "Marqués de Comares", quien: ["diego-comares"] },
+    { titulo: "Marqués de Priego", quien: ["pedro-priego"] },
+    { titulo: "Señora de Villena", quien: ["juana-manuel"], senorio: true },
     { titulo: "Ungo", quien: ["casilda-velasco"], senorio: true }
   ]
 };

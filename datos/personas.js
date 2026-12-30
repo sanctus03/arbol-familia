@@ -154,7 +154,7 @@ FAMILIA.personas = [
   { id: "quirino-ruiz", nombre: "Quirino", ap1: "Ruiz de Cenzano", ap2: "Herreros", apellidos: "Ruiz de Cenzano y Herreros", sexo: "h", padre: "eugenio-ruiz", madre: "josefa-herreros", pareja: "benita-sillero", vida: "fallecido", base: ["confirmado por la familia", "sepultura"],
     nac: { fecha: "1862", aprox: true, lugar: "larioja", estado: "confirmado por documento", fuente: "logrono" }, def: { fecha: "1939-03-29", lugar: "larioja", estado: "confirmado por documento", fuente: "logrono" }, lugares: ["larioja"],
     oficio: { texto: "Escultor y profesor", estado: "confirmado por documento", fuente: "bejar" },
-    historia: "En 1888 llevó una estatua a la Exposición Universal de Barcelona. Dio clase en Béjar desde 1889, vivió en Calahorra hacia 1895 y enseñó en la Escuela de Artes e Industrias de Logroño desde 1903. Se jubiló en 1933. En 1904 heredó de {{eugenio-ruiz|Eugenio}} una casa en la calle Marqués de San Nicolás. Nació y murió en Logroño. Tenía 76 años, y de ahí sale el año en que nació. Su esquela nombra a sus hijos, {{jesus-ruiz|Jesús}} y {{josefa-ruiz|María Josefa}}, y a su hermano {{elias-ruiz|Elías}}.", estados: { "pareja": ["confirmado por documento", "logrono"], "estatua de 1888": ["confirmado por documento", "exposicion"], "Calahorra y la casa heredada": ["confirmado por documento", "calahorra"] } },
+    historia: "En 1888 llevó una estatua a la Exposición Universal de Barcelona. Dio clase en Béjar desde 1889. Ese año pidió una plaza de profesor en Manila, pero no se la dieron. Vivió en Calahorra hacia 1895 y enseñó en la Escuela de Artes e Industrias de Logroño desde 1903. Se jubiló en 1933. En 1904 heredó de {{eugenio-ruiz|Eugenio}} una casa en la calle Marqués de San Nicolás. Nació y murió en Logroño. Tenía 76 años, y de ahí sale el año en que nació. Su esquela nombra a sus hijos, {{jesus-ruiz|Jesús}} y {{josefa-ruiz|María Josefa}}, y a su hermano {{elias-ruiz|Elías}}.", estados: { "pareja": ["confirmado por documento", "logrono"], "plaza en Manila": ["confirmado por documento", "manila"], "estatua de 1888": ["confirmado por documento", "exposicion"], "Calahorra y la casa heredada": ["confirmado por documento", "calahorra"] } },
   { id: "benita-sillero", nombre: "Benita", ap1: "Sillero", ap2: "Martínez", sexo: "m", pareja: "quirino-ruiz", vida: "fallecido", base: ["confirmado por la familia", "sepultura"], lugares: ["alcanadre", "larioja"],
     nac: { fecha: "1862", aprox: true, lugar: "alcanadre", estado: "confirmado por documento", fuente: "logrono" }, def: { fecha: "1922-05", lugar: "larioja", estado: "confirmado por documento", fuente: "logrono" },
     historia: "Era de Alcanadre, un pueblo de La Rioja junto al Ebro. Murió en Logroño con 59 años, y de ahí sale el año en que nació. La enterraron el 20 de mayo de 1922.", estados: { "pareja": ["confirmado por documento", "logrono"], "lugares": ["confirmado por documento", "logrono"] } },
@@ -371,11 +371,13 @@ FAMILIA.fuentes = {
   burgos1972: "Diario de Burgos, 12 de junio de 1971 y 8 de enero de 1972, página 10",
   reyes: "«Para casar con lustre i conveniencias», de Eulalio de los Reyes López, revista Historia y Genealogía, 2025",
   gomera: "hojas de servicio de las Milicias de La Gomera, 1786, en el Archivo General de Simancas",
+  manila: "solicitud de Quirino al Ministerio de Ultramar, 1889, Archivo Histórico Nacional",
+  atlante: "El Atlante, de Santa Cruz de Tenerife, 6 de mayo de 1837",
   basemed: "base genealógica de la Fundación Casa Ducal de Medinaceli",
   necrologio: "«Necrologio nobiliario madrileño del siglo XVIII», de José Miguel de Mayoralgo, revista Hidalguía, 2016 y 2017, con las partidas de entierro",
   nobleza: "fichas y papeles de los Santa Cruz, los Montemar y los Waldstein en el Archivo Histórico de la Nobleza",
   luque: "archivo de los condes de Luque, en el Archivo Histórico de la Nobleza",
   consejos: "expedientes de títulos, de órdenes militares y del Real Seminario de Nobles, en el Archivo Histórico Nacional",
-  rahmas: "vidas de los Contreras, los Herrasti, los Lasso, los Luque, los Moncada, los duques de Segorbe y el primer marqués del Salar en la Real Academia de la Historia",
+  rahmas: "vidas de los Contreras, los Herrasti, los Lasso, los Luque, los Moncada, los duques de Segorbe, los reyes y el primer marqués del Salar en la Real Academia de la Historia",
   ndb: "Deutsche Biographie, la biografía nacional alemana"
 };

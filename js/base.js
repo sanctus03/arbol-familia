@@ -29,7 +29,7 @@ const rama = p => { const a = deQuien(p); return a && a.n > 1 ? ramaN(a.n) : p.r
 const color = r => r ? `var(--${r})` : "var(--tinta)";
 const ANTE = [["", ""], ["Padre", "Madre"], ["Abuelo", "Abuela"], ["Bisabuelo", "Bisabuela"], ["Tatarabuelo", "Tatarabuela"], ["Trastatarabuelo", "Trastatarabuela"]];
 const FILAS = ["Nosotros", "Padres", "Abuelos", "Bisabuelos", "Tatarabuelos", "Trastatarabuelos"];
-const NUM = { 6: "Seis", 7: "Siete", 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince", 16: "Dieciséis", 17: "Diecisiete", 18: "Dieciocho", 19: "Diecinueve", 20: "Veinte", 21: "Veintiuna", 22: "Veintidós" };
+const NUM = { 6: "Seis", 7: "Siete", 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince", 16: "Dieciséis", 17: "Diecisiete", 18: "Dieciocho", 19: "Diecinueve", 20: "Veinte", 21: "Veintiuna", 22: "Veintidós", 23: "Veintitrés", 24: "Veinticuatro", 25: "Veinticinco", 26: "Veintiséis", 27: "Veintisiete", 28: "Veintiocho" };
 const nomFila = g => FILAS[g] || `${NUM[g] || g} generaciones atrás`;
 function parentesco(p) {
   const m = p.sexo === "m" ? 1 : 0;
