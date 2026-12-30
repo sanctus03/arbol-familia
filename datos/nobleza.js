@@ -88,6 +88,8 @@ FAMILIA.nobleza = {
     { titulo: "Rey de Castilla", quien: ["juan-i-castilla", "enrique-ii", "alfonso-xi", "fernando-iv", "sancho-iv", "alfonso-x", "fernando-iii"] },
     { titulo: "Rey de Portugal", quien: ["dionis-portugal"] },
     { titulo: "Duque de Lerma", quien: ["mariana-sandoval", "francisco-lerma-ii", "francisco-lerma"], nota: "{{francisco-lerma|Francisco}}, el hombre de confianza de Felipe III, fue el primero." },
+    { titulo: "Conde de Lerma", quien: ["francisco-sandoval-iv", "luis-sandoval", "bernardo-sandoval"], nota: "Antes de que fuera ducado. {{bernardo-sandoval|Bernardo}} era también marqués de Denia." },
+    { titulo: "Duque de Gandía", quien: ["francisco-borja", "juan-borja-iii", "juan-borja-ii"], nota: "{{francisco-borja|Francisco}} es san Francisco de Borja." },
     { titulo: "Duquesa de Cardona", quien: ["juana-cardona"] },
     { titulo: "Marqués de Comares", quien: ["diego-comares"] },
     { titulo: "Marqués de Priego", quien: ["luis-ignacio-cordoba", "alonso-cordoba-mudo", "pedro-priego"] },
