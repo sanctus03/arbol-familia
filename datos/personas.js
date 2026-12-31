@@ -414,6 +414,7 @@ FAMILIA.fuentes = {
   abarca: "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684",
   comillas: "«Un pezzo di Roma a Madrid», de Henar Pizarro Llorente, Universidad Pontificia Comillas, 2014",
   estudio1928: "«Antecedentes sobre las familias gomeras», de Luis Fernández Pérez, cronista de La Gomera, Revista de Historia, octubre de 1928",
+  casanova: "«Noticias sobre la familia Casanova en la isla de La Gomera», notas a máquina en FamilySearch, sin papeles a la vista",
   padron1680: "padrones de La Gomera de 1680, copiados por José Antonio Cebrián Latasa, Archivo Diocesano de La Laguna",
   moracuba: "papeles sobre los Mora de Francisco Xavier de Santa Cruz y Mallén, hacia 1946",
   lerones1861: "libro de bautismos de Lerones, 1858 y 1861, Diócesis de Santander",

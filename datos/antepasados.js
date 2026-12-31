@@ -737,7 +737,7 @@
     ["maria-concepcion-arvelo", "María", "m", "de la Concepción", "", "salvador-arvelo", "", "", { lugares: ["hermigua"], historia: "Fue la madre de {{sebastian-roldan-arvelo|Sebastián Roldán}} y de {{juan-mora-melian|Juan de Mora}}." }],
     ["juan-mora-melian", "Juan", "h", "Mora", "Melián", "magdalena-peraza", "salvador-arvelo", "maria-concepcion-arvelo", { apellidos: "de Mora Melián", lugares: ["hermigua"], boda: { fecha: "1694", lugar: "hermigua" }, historia: "Era hermano de {{sebastian-roldan-arvelo|Sebastián Roldán}}. Unas notas de familia lo llaman Juan de Mora Albelo." }],
     ["magdalena-peraza", "Magdalena", "m", "Peraza de Ayala", "Fernández", "juan-mora-melian", "melchor-peraza", "sebastiana-fernandez-carrillo", { nac: { fecha: "1676", aprox: true, estado: "confirmado por documento", fuente: "padron1680" }, boda: { fecha: "1694", lugar: "hermigua" }, lugares: ["gomera"], historia: "En 1680 tenía cuatro años y vivía en San Sebastián de La Gomera con sus padres y dos hermanos, María y Andrés.", estados: { "la casa de 1680": ["confirmado por documento", "padron1680"] } }],
-    ["melchor-peraza", "Melchor", "h", "Peraza de Ayala", "", "sebastiana-fernandez-carrillo", "", "", { nac: { fecha: "1646", aprox: true, estado: "confirmado por documento", fuente: "padron1680" }, lugares: ["gomera"], oficio: { texto: "Capitán. Corregidor de La Gomera en 1680", estado: "confirmado por documento", fuente: "padron1680" }, historia: "En el censo de 1680 tenía 34 años. Unas notas de familia dicen que nació en 1643. En su casa vivían también dos sobrinos, Gaspar y Fernando.", estados: { "la casa de 1680": ["confirmado por documento", "padron1680"] } }],
+    ["melchor-peraza", "Melchor", "h", "Peraza de Ayala", "", "sebastiana-fernandez-carrillo", "hernan-diaz-aguiar", "leonor-peraza-ayala", { nac: { fecha: "1646", aprox: true, estado: "confirmado por documento", fuente: "padron1680" }, lugares: ["gomera"], oficio: { texto: "Capitán. Corregidor de La Gomera en 1680", estado: "confirmado por documento", fuente: "padron1680" }, historia: "En el censo de 1680 tenía 34 años. Unas notas de familia dicen que nació en 1643. En su casa vivían también dos sobrinos, Gaspar y Fernando.", estados: { "padres": ["probable", "casanova"], "la casa de 1680": ["confirmado por documento", "padron1680"] } }],
     ["sebastiana-fernandez-carrillo", "Sebastiana", "m", "Fernández", "Carrillo", "melchor-peraza", "", "", { nac: { fecha: "1648", aprox: true, estado: "confirmado por documento", fuente: "padron1680" }, lugares: ["gomera"], historia: "En 1680 tenía 32 años. Unas notas de familia la llaman Fernández Méndez." }],
     ["domingo-febles", "Domingo", "h", "Febles", "Arteaga", "francisca-espinosa-martel", "", "", { historia: "Era de la isla de El Hierro y vivía allí. También escriben su apellido Febres." }],
     ["francisca-espinosa-martel", "Francisca", "m", "Espinosa", "Martel", "domingo-febles", "", "", { historia: "Era de la isla de El Hierro y vivía allí." }],
@@ -750,10 +750,10 @@
     ["juan-velarde-diez", "Juan", "h", "Velarde", "Díez", "", "antonio-velarde-lomena", "manuela-diez", { lugares: ["cantabria"], boda: { fecha: "1785-02-05", lugar: "cantabria" }, historia: "Era hermano de {{jose-velarde-diez|José}}. Se casó en Vendejo con Josefa Pérez, que era de allí. Los padres de ella eran Manuel Pérez y Juana Fuente, y ya habían muerto." }]
   ]);
   grupo("confirmado por documento", "loscos", [
-    ["mariano-velarde-alonso", "Mariano", "h", "Velarde", "Alonso", "", "jose-velarde-diez", "maria-alonso-madrid", { lugares: ["cantabria"], notaVida: "Nació en 1795 o en 1797 y murió antes de diciembre de 1858.", historia: "Era de Los Cos. Hay dos bautismos que pueden ser el suyo. Se casó con Catalina de Rábago y tuvieron un hijo, Felipe, que vivía en Lerones.", estados: { "su mujer y su hijo": ["confirmado por documento", "lerones1861"], "murió antes de 1858": ["confirmado por documento", "lerones1861"] } }]
+    ["mariano-velarde-alonso", "Mariano", "h", "Velarde", "Alonso", "", "jose-velarde-diez", "maria-alonso-madrid", { lugares: ["cantabria"], notaVida: "Nació en 1795 o en 1797 y murió antes de diciembre de 1858.", historia: "Era de Los Cos. Hay dos bautismos que pueden ser el suyo. Se casó con Catalina de Rábago y tuvieron un hijo, {{felipe-velarde-rabago|Felipe}}, que vivía en Lerones.", estados: { "su mujer y su hijo": ["confirmado por documento", "lerones1861"], "murió antes de 1858": ["confirmado por documento", "lerones1861"] } }]
   ]);
   grupo("confirmado por documento", "moracuba", [
-    ["jose-mora-fernandez", "José", "h", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], def: { fecha: "1813-08-06" }, historia: "Se fue a Cuba y vivió primero en Camarones. Se casó con María de la Candelaria González de Arbelo, nacida en 1764. Hizo testamento en mayo de 1813 y murió en Santa Clara. Su hijo Joaquín nació en 1786.", estados: { "padres": ["probable", "moracuba"] } }],
+    ["jose-mora-fernandez", "José", "h", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], def: { fecha: "1813-08-06" }, historia: "Se fue a Cuba y vivió primero en Camarones. Se casó con María de la Candelaria González de Arbelo, nacida en 1764. Hizo testamento en mayo de 1813 y murió en Santa Clara. Tuvieron al menos cuatro hijos.", estados: { "padres": ["probable", "moracuba"] } }],
     ["gaspar-mora-fernandez", "Gaspar", "h", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], historia: "Sale en un estudio sobre los Mora que se fueron a Cuba.", estados: { "padres": ["probable", "moracuba"] } }],
     ["francisca-mora-fernandez", "Francisca", "m", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], historia: "También la llamaban Francisca de Paula. Sale en un estudio sobre los Mora que se fueron a Cuba.", estados: { "padres": ["probable", "moracuba"] } }]
   ]);
@@ -769,7 +769,7 @@
   grupo("confirmado por documento", "calatrava1862", [
     ["fernando-coello-vilches", "Fernando", "h", "Coello de Portugal", "Vilches", "isabel-arquellada", "juan-coello-sotomayor", "ines-vilches", {"boda":{"fecha":"1678-11-27","lugar":"jaen"},"lugares":["jaen"],"oficio":{"texto":"Caballero de Santiago. Alguacil mayor de la Inquisición"},"historia":"Se casó en la parroquia de San Bartolomé de Jaén. Era viudo de Gerónima Méndez de Pineda."}],
     ["isabel-arquellada", "Isabel Teresa", "m", "Arquellada", "Guzmán", "fernando-coello-vilches", "alonso-arquellada", "maria-contreras-mesia", {"lugares":["jaen"],"historia":"Antes había estado casada con Pedro de Contreras, caballero de Calatrava."}],
-    ["juan-coello-sotomayor", "Juan", "h", "Coello de Portugal", "Sotomayor", "ines-vilches", "diego-coello", "francisca-sotomayor", {"lugares":["jaen"],"historia":"Otro hijo suyo, Diego, entró en la orden de Calatrava en 1667.","estados":{"padres":["confirmado por documento","calatrava1667"]}}],
+    ["juan-coello-sotomayor", "Juan", "h", "Coello de Portugal", "Sotomayor", "ines-vilches", "diego-coello", "francisca-sotomayor", {"lugares":["jaen"],"historia":"Otro hijo suyo, {{diego-coello-vilches|Diego}}, entró en la orden de Calatrava en 1667.","estados":{"padres":["confirmado por documento","calatrava1667"]}}],
     ["ines-vilches", "Inés", "m", "Vilches", "Coello", "juan-coello-sotomayor", "francisco-vilches", "mariana-mirez", {"lugares":["jaen"],"estados":{"padres":["confirmado por documento","calatrava1667"]}}],
     ["alonso-arquellada", "Alonso", "h", "Arquellada", "Guzmán", "maria-contreras-mesia", "", "", {"lugares":["jaen"],"oficio":{"texto":"Caballero veinticuatro de Jaén"}}],
     ["maria-contreras-mesia", "María", "m", "Contreras", "Mesía", "alonso-arquellada", "", "", {"lugares":["jaen"]}],
@@ -885,5 +885,65 @@
     ["jose-mora-salazar", "José", "h", "Mora", "", "catalina-fernandez-salazar", "", "", {"lugares":["vallehermoso"],"oficio":{"texto":"Capitán"},"historia":"Un estudio cubano dice que {{catalina-fernandez-salazar|Catalina}} y él eran de Vallehermoso y que allí vivían.","estados":{"Vallehermoso":["probable","moracuba"],"lugares":["probable","moracuba"]}}],
     ["catalina-fernandez-salazar", "Catalina", "m", "Fernández", "Salazar", "jose-mora-salazar", "", "", {"lugares":["vallehermoso"],"estados":{"lugares":["probable","moracuba"]}}],
     ["domingo-mora-fernandez", "Domingo", "h", "Mora", "Fernández", "", "domingo-mora-orejon", "josefa-mora-salazar", {"nac":{"fecha":"1794-04-16","lugar":"hermigua"},"def":{"fecha":"1879","aprox":true},"lugares":["tenerife"],"oficio":{"texto":"Doctor"},"historia":"Era hermano de {{maria-mora|María}}. Vivía en Santa Cruz de Tenerife. Se casó con María Concepción Moriarty y no tuvieron hijos. Ella pidió una pensión, y en esos papeles está su partida de bautismo."}]
+  ]);
+
+  // Todo lo encontrado entre el 30 y el 31 de diciembre de 2026, añadido con el sí de Santiago
+  grupo("probable", "casanova", [
+    ["hernan-diaz-aguiar","Hernán","h","Díaz de Aguiar","","leonor-peraza-ayala","luis-madrid","maria-aguiar",{"lugares":["gomera"],"oficio":{"texto":"Capitán y regidor perpetuo de La Gomera"},"historia":"También usaba el apellido Madrid."}],
+    ["leonor-peraza-ayala","Leonor","m","Peraza de Ayala","","hernan-diaz-aguiar","hernan-peraza-ayala","magdalena-bohorques",{"lugares":["gomera"],"nac":{"fecha":"1604","lugar":"gomera"}}],
+    ["luis-madrid","Luis","h","de Madrid","","maria-aguiar","","",{"lugares":["gomera"],"oficio":{"texto":"Regidor de La Gomera y familiar de la Inquisición"}}],
+    ["maria-aguiar","María","m","de Aguiar","","luis-madrid","","",{"lugares":["gomera"]}],
+    ["hernan-peraza-ayala","Hernán","h","Peraza de Ayala","","magdalena-bohorques","","",{"lugares":["gomera"],"oficio":{"texto":"Capitán y regidor de La Gomera"},"historia":"Las notas dicen que venía de los condes de La Gomera, pero no explican los pasos. No está probado."}],
+    ["magdalena-bohorques","Magdalena","m","Bohorques","","hernan-peraza-ayala","","",{"lugares":["gomera"]}],
+    ["francisca-albelo","Francisca","m","Albelo","Peraza","","juan-mora-melian","magdalena-peraza",{"lugares":["hermigua"],"boda":{"fecha":"1739-02-22","lugar":"hermigua"},"historia":"Era hermana de {{leonor-peraza|Leonor}}. Se casó con José Rodríguez Casanova."}]
+  ]);
+  grupo("confirmado por documento", "estudio1928", [
+    ["domingo-roldan-peraza","Domingo","h","Roldán","Peraza","","sebastian-roldan-manzano","francisca-peraza",{"lugares":["gomera"],"oficio":{"texto":"Alcalde mayor de La Gomera, elegido en 1798"},"historia":"Era hermano de {{jose-maria-roldan|José María}}. Se casó con su sobrina {{maria-roldan-castilla|María}}. Administraba las rentas del conde de La Gomera. En 1808 lo arrestaron y le pusieron una multa por defender los derechos del conde. En 1827 lo saquearon y le robaron su dinero."}],
+    ["fernando-mora-peraza","Fernando","h","Mora","Peraza de Ayala","","juan-mora-melian","magdalena-peraza",{"apellidos":"de Mora y Peraza de Ayala","lugares":["gomera"],"historia":"Era hermano de {{leonor-peraza|Leonor}}. Se casó con Rita Francisca de Torres."}],
+    ["maria-roldan-castilla","María","m","Roldán","Castilla","","jose-maria-roldan","manuela-castilla",{"lugares":["gomera"],"historia":"Se casó con su tío {{domingo-roldan-peraza|Domingo}}, hermano de su padre."}],
+    ["francisco-roldan-castilla","Francisco","h","Roldán","Castilla","","jose-maria-roldan","manuela-castilla",{"lugares":["gomera"],"historia":"Se casó con María Peraza y Manrique."}],
+    ["maria-manuela-roldan","María Manuela","m","Roldán","Castilla","","jose-maria-roldan","manuela-castilla",{"lugares":["gomera"],"historia":"Se casó con Juan Cabrera y Rodríguez."}],
+    ["josefa-roldan-castilla","Josefa","m","Roldán","Castilla","","jose-maria-roldan","manuela-castilla",{"lugares":["gomera"],"historia":"Se casó con Domingo García de Castilla."}],
+    ["rafaela-roldan-castilla","Rafaela","m","Roldán","Castilla","","jose-maria-roldan","manuela-castilla",{"lugares":["gomera"],"historia":"Se casó con José Antonio de Cabrera."}],
+    ["ramon-roldan-castilla","Ramón","h","Roldán","Castilla","","jose-maria-roldan","manuela-castilla",{"lugares":["gomera"],"boda":{"fecha":"1802","lugar":"vallehermoso"},"historia":"Se casó con Tomasa González Fernández."}]
+  ]);
+  grupo("confirmado por documento", "padron1680", [
+    ["juan-roldan-manuel","Juan","h","Roldán","Manuel","","sebastian-roldan-arvelo","maria-manuel",{"lugares":["hermigua"],"nac":{"fecha":"1677","aprox":true,"lugar":"hermigua"},"historia":"En el censo de 1680 tenía tres años."}],
+    ["francisco-roldan-manuel","Francisco","h","Roldán","Manuel","","sebastian-roldan-arvelo","maria-manuel",{"lugares":["hermigua"],"nac":{"fecha":"1679","aprox":true,"lugar":"hermigua"},"historia":"En el censo de 1680 tenía un año."}],
+    ["baltasar-roldan-manuel","Baltasar","h","Roldán","Manuel","","sebastian-roldan-arvelo","maria-manuel",{"lugares":["hermigua"],"nac":{"fecha":"1680","aprox":true,"lugar":"hermigua"},"historia":"En el censo de 1680 tenía tres meses."}],
+    ["maria-peraza-fernandez","María","m","Peraza de Ayala","Fernández","","melchor-peraza","sebastiana-fernandez-carrillo",{"lugares":["gomera"],"nac":{"fecha":"1668","aprox":true},"historia":"En el censo de 1680 tenía doce años."}],
+    ["andres-peraza-fernandez","Andrés","h","Peraza de Ayala","Fernández","","melchor-peraza","sebastiana-fernandez-carrillo",{"lugares":["gomera"],"nac":{"fecha":"1674","aprox":true},"historia":"En el censo de 1680 tenía seis años."}]
+  ]);
+  grupo("confirmado por documento", "nobiliario", [
+    ["francisco-trujillo-grasso","Francisco","h","Trujillo","Grasso","","miguel-trujillo","emilia-grasso",{"lugares":["hermigua"],"historia":"Sale en la genealogía de 1956 como hijo de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."}],
+    ["isabel-trujillo-grasso","Isabel","m","Trujillo","Grasso","","miguel-trujillo","emilia-grasso",{"lugares":["hermigua"],"historia":"Sale en la genealogía de 1956 como hija de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."}],
+    ["margarita-trujillo-grasso","Margarita","m","Trujillo","Grasso","","miguel-trujillo","emilia-grasso",{"lugares":["hermigua"],"historia":"Sale en la genealogía de 1956 como hija de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."}],
+    ["carlota-trujillo-grasso","Carlota","m","Trujillo","Grasso","","miguel-trujillo","emilia-grasso",{"lugares":["hermigua"],"historia":"Sale en la genealogía de 1956 como hija de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."}],
+    ["lorenzo-trujillo-grasso","Lorenzo","h","Trujillo","Grasso","","miguel-trujillo","emilia-grasso",{"lugares":["hermigua"],"historia":"Sale en la genealogía de 1956 como hijo de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."}]
+  ]);
+  grupo("confirmado por documento", "moracuba", [
+    ["joaquin-mora-gonzalez","Joaquín","h","Mora","González de Arbelo","","jose-mora-fernandez","",{"nac":{"fecha":"1786"},"def":{"fecha":"1852"},"historia":"Nació en Camarones, en Cuba. Se casó con Bárbara González de Ávila y Meza."}],
+    ["jose-maria-mora-gonzalez","José María","h","Mora","González de Arbelo","","jose-mora-fernandez","",{"historia":"Vivió en Cuba."}],
+    ["maria-manuela-mora-gonzalez","María Manuela","m","Mora","González de Arbelo","","jose-mora-fernandez","",{"historia":"Vivió en Cuba."}],
+    ["nieves-mora-gonzalez","María de las Nieves","m","Mora","González de Arbelo","","jose-mora-fernandez","",{"historia":"Nació en Camarones, en Cuba."}]
+  ]);
+  grupo("confirmado por documento", "loscos", [
+    ["manuela-velarde-diez","Manuela","m","Velarde","Díez","","antonio-velarde-lomena","manuela-diez",{"lugares":["cantabria"],"historia":"Era hermana de {{jose-velarde-diez|José}}. Se casó en Los Cos con Marcos de Mediavilla."}],
+    ["vicenta-velarde-alonso","Vicenta","m","Velarde","Alonso","","jose-velarde-diez","maria-alonso-madrid",{"lugares":["cantabria"],"nac":{"fecha":"1789","lugar":"cantabria"},"historia":"La bautizaron en Los Cos."}],
+    ["rosa-velarde-alonso","Rosa Mónica","m","Velarde","Alonso","","jose-velarde-diez","maria-alonso-madrid",{"lugares":["cantabria"],"nac":{"fecha":"1792","lugar":"cantabria"},"historia":"La bautizaron en Los Cos."}],
+    ["francisco-geronimo-velarde-alonso","Francisco Gerónimo","h","Velarde","Alonso","","jose-velarde-diez","maria-alonso-madrid",{"lugares":["cantabria"],"nac":{"fecha":"1799","lugar":"cantabria"},"historia":"Lo bautizaron en Los Cos."}],
+    ["manuel-jose-velarde-alonso","Manuel José","h","Velarde","Alonso","","jose-velarde-diez","maria-alonso-madrid",{"lugares":["cantabria"],"nac":{"fecha":"1801","lugar":"cantabria"},"historia":"Lo bautizaron en Los Cos."}],
+    ["maria-manuela-velarde-alonso","María Manuela","m","Velarde","Alonso","","jose-velarde-diez","maria-alonso-madrid",{"lugares":["cantabria"],"nac":{"fecha":"1803","lugar":"cantabria"},"historia":"La bautizaron en Los Cos."}]
+  ]);
+  grupo("confirmado por documento", "lerones1861", [
+    ["felipe-velarde-rabago","Felipe","h","Velarde","Rábago","","mariano-velarde-alonso","",{"lugares":["cantabria"],"historia":"Su madre era Catalina de Rábago. Vivía en Lerones. Se casó con Lorenza Herrero y luego con Gregoria Gómez."}]
+  ]);
+  // De la familia materna
+  grupo("confirmado por documento", "calatrava1667", [
+    ["diego-coello-vilches","Diego","h","Coello de Portugal","Vilches","","juan-coello-sotomayor","ines-vilches",{"lugares":["jaen"],"oficio":{"texto":"Caballero de Calatrava"},"historia":"Era hermano de {{fernando-coello-vilches|Fernando}}. Aprobaron su entrada en la orden el 1 de junio de 1667."}]
+  ]);
+  grupo("confirmado por documento", "anales1888", [
+    ["josefa-herrasti-vasco","Josefa","m","Pérez de Herrasti","Vasco","","juan-perez-herrasti","joaquina-vasco",{"historia":"Era hija del primer matrimonio de {{joaquina-vasco|Joaquina}}. Fue hermana de madre, y prima, de {{francisca-perez-herrasti|Francisca}}."}],
+    ["antonia-herrasti-vasco","Antonia","m","Pérez de Herrasti","Vasco","","jose-perez-herrasti","joaquina-vasco",{"nac":{"fecha":"1851"},"historia":"Era hermana mayor de {{francisca-perez-herrasti|Francisca}}."}]
   ]);
 })();
