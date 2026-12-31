@@ -136,7 +136,7 @@ FAMILIA.personas = [
     estados: { "padres": ["confirmado por documento", "nacimiento1885"], "madre": ["confirmado por documento", "palentino"], "lugares": ["confirmado por documento", "nacimiento1885"] } },
   { id: "isidoro-velarde", nombre: "Isidoro Mariano", ap1: "Velarde", ap2: "García", sexo: "h", padre: "angel-velarde-alonso", madre: "juliana-garcia", vida: "fallecido", base: ["confirmado por documento", "nacimiento1885"], lugares: ["palencia"],
     nac: { fecha: "1885-01-24", lugar: "palencia" }, oficio: { texto: "Abogado y funcionario de Hacienda" },
-    historia: "Era hermano de {{angel-velarde|Ángel}}, el gobernador. Nació en la calle Mayor Principal de Palencia, número 96. Estudió Derecho en Valladolid. No sabemos cuándo murió, pero nació hace más de 140 años." },
+    historia: "Era hermano de {{angel-velarde|Ángel}}, el gobernador. Nació en la calle Mayor Principal de Palencia, número 96. Estudió Derecho en Valladolid y pidió el título en junio de 1910. No sabemos cuándo murió, pero nació hace más de 140 años." },
   { id: "juliana-garcia", nombre: "Juliana", ap1: "García", ap2: "Martín", sexo: "m", padre: "juan-garcia", madre: "marta-martin", pareja: "angel-velarde-alonso", vida: "fallecido", base: ["confirmado por la familia", "testamento"], lugares: ["palencia"],
     nac: { fecha: "1853", aprox: true, estado: "confirmado por documento", fuente: "nacimiento1885" },
     def: { fecha: "1925", lugar: "madrid", estado: "confirmado por documento", fuente: "rioja1925" },
@@ -168,9 +168,9 @@ FAMILIA.personas = [
   { id: "josefa-herreros", nombre: "Josefa", ap1: "Herreros", ap2: "Alcelay", apellidos: "Herreros y Alcelay", sexo: "m", pareja: "eugenio-ruiz", vida: "fallecido", base: ["confirmado por la familia", "sepultura"],
     notaVida: "No tenemos sus fechas. Su bisnieta ya vivía en 1936, así que nació hace más de 110 años." },
 
-  // Los Ruiz de Cenzano hacia atrás: solo los da «Repertorio familiar», sin papeles detrás
-  { id: "valentin-ruiz", nombre: "Valentín", ap1: "Ruiz de Cenzano", ap2: "Jubera", sexo: "h", padre: "gregorio-ruiz", madre: "juana-jubera", pareja: "manuela-segura", vida: "fallecido", enlace: "probable", base: ["probable", "repertorio"],
-    nac: { fecha: "1787", lugar: "larioja" }, historia: "Nació en Logroño. En la genealogía de donde sale está escrito «Balentín»." },
+  // Los Ruiz de Cenzano hacia atrás: los da «Repertorio familiar», sin papeles detrás. De Valentín sí hay uno, de 1815
+  { id: "valentin-ruiz", nombre: "Valentín", ap1: "Ruiz de Cenzano", ap2: "Jubera", sexo: "h", padre: "gregorio-ruiz", madre: "juana-jubera", pareja: "manuela-segura", vida: "fallecido", enlace: "probable", base: ["confirmado por documento", "logrono1815"],
+    nac: { fecha: "1787", lugar: "larioja", estado: "probable", fuente: "repertorio" }, historia: "El 22 de julio de 1815 fue testigo de una boda en la iglesia de Santiago el Real, en Logroño. La partida lo llama don Valentín Ruiz de Cenzano y Jubera, y dice que era vecino de la ciudad. Falta el papel que diga que era el padre de {{eugenio-ruiz|Eugenio}}.", estados: { "padres": ["probable", "repertorio"], "pareja": ["probable", "repertorio"] } },
   { id: "manuela-segura", nombre: "Manuela", ap1: "Segura", ap2: "Uraín", sexo: "m", pareja: "valentin-ruiz", vida: "fallecido", enlace: "probable", base: ["probable", "repertorio"],
     notaVida: "No tenemos sus fechas. Su hijo Eugenio nació hacia 1826." },
   { id: "gregorio-ruiz", nombre: "Gregorio", ap1: "Ruiz de Cenzano", sexo: "h", padre: "diego-ruiz", madre: "josefa-montalbo", pareja: "juana-jubera", vida: "fallecido", enlace: "probable", base: ["probable", "repertorio"],
@@ -364,6 +364,7 @@ FAMILIA.fuentes = {
   aficionados: "árboles de aficionados en Geneanet y Geni, sin partidas a la vista",
   laprensa: "La Prensa, de Santa Cruz de Tenerife, 15 de agosto de 1913 y 14 y 19 de marzo de 1931",
   maestros: "listas de maestros del Boletín Oficial de Santander, 9 de mayo de 1882 y 13 de junio de 1888, página 2",
+  logrono1815: "partida de boda de la parroquia de Santiago el Real de Logroño, 22 de julio de 1815, copiada en un pleito de hidalguía de la Chancillería de Valladolid",
   nobiliario: "«Fernández-Trujillo», de Dacio V. Darias y Padrón, en Armería y nobiliario de los reinos españoles, 1956, páginas 520 a 525",
   roldan: "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
   palentino: "El Diario Palentino, noticias de 1893, 1894, 1897, 1900 y 1934",
