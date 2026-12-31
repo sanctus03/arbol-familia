@@ -370,6 +370,7 @@ FAMILIA.fuentes = {
   allo1774: "hidalguía de Domingo Antonio Bermúdez de Castro: testigos de 1771 en Galicia y papeles de Cádiz de 1790 y 1791",
   anales1888: "«Anales de la nobleza de España», anuario de 1888, páginas 195 a 197",
   aguayo: "«Descripción genealógica de la Casa de Aguayo», libro impreso en 1781",
+  extracto1716: "extracto de nobleza que Andrés Pérez de Herrasti presentó hacia 1716, dos copias en un archivo de Écija",
   santiago1716: "pruebas de Andrés Pérez de Herrasti para la orden de Santiago, 1716",
   nobiliario: "«Fernández-Trujillo», de Dacio V. Darias y Padrón, en Armería y nobiliario de los reinos españoles, 1956, páginas 520 a 525",
   roldan: "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
