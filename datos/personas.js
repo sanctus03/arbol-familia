@@ -413,5 +413,7 @@ FAMILIA.fuentes = {
   pulgar: "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, 1834",
   abarca: "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684",
   comillas: "«Un pezzo di Roma a Madrid», de Henar Pizarro Llorente, Universidad Pontificia Comillas, 2014",
+  inquisicion1773: "ficha del proceso INQ-077.006 de la Inquisición de Canarias, 1773-1774, El Museo Canario",
+  vendejo1785: "libro de matrimonios de Vendejo, boda del 5 de febrero de 1785, Diócesis de Santander",
   cardenales: "«The Cardinals of the Holy Roman Church», de Salvador Miranda"
 };
