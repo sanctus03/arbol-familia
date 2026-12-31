@@ -716,4 +716,18 @@
     ["francesco-gonzaga", "Francesco", "h", "Gonzaga", "", "laura-pico", "", "", {"nac":{"fecha":"1648"},"def":{"fecha":"1723"},"boda":{"fecha":"1680"},"oficio":{"texto":"Príncipe de Castiglione"}}],
     ["laura-pico", "Laura", "m", "Pico della Mirandola", "", "francesco-gonzaga", "", "", {"nac":{"fecha":"1660"},"def":{"fecha":"1720"}}]
   ]);
+
+  // Los Velarde de Los Cos y de Lomeña: libros de bautismo de Los Cos
+  grupo(DOC, "loscos", [
+    ["joaquin-velarde", "Joaquín", "h", "Velarde", "Alonso", "maria-gomez-piasca", "jose-velarde-diez", "maria-alonso-madrid", { enlace: "probable", historia: "Era de Los Cos, al lado de Piasca. En agosto de 1806 ya bautizaba a un hijo con {{maria-gomez-piasca|María}}. Creemos que es el padre de {{mateo-velarde|Mateo}}, el maestro de Vada. El cura escribe el apellido con B: Belarde." }],
+    ["maria-gomez-piasca", "María", "m", "Gómez", "González de la Penilla", "joaquin-velarde", "sebastian-gomez", "antonia-gonzalez-penilla", { enlace: "probable", historia: "Era de Piasca. Tuvo al menos cinco hijos con {{joaquin-velarde|Joaquín}} entre 1806 y 1819." }],
+    ["jose-velarde-diez", "José", "h", "Velarde", "Díez", "maria-alonso-madrid", "antonio-velarde-lomena", "manuela-diez", { historia: "Vivía en Los Cos con {{maria-alonso-madrid|María}} y allí bautizaron a sus hijos desde 1789 al menos. Varios bautismos dicen que era de Lomeña. El de {{mateo-velarde|Mateo}} parece decir que era de Barreda." }],
+    ["maria-alonso-madrid", "María", "m", "Alonso", "de la Madrid", "jose-velarde-diez", "antonio-alonso-cos", "maria-madrid", { historia: "Era de Los Cos." }],
+    ["sebastian-gomez", "Sebastián", "h", "Gómez", "", "antonia-gonzalez-penilla", "", "", { historia: "Era de Piasca. Seguramente es él, o un hijo suyo del mismo nombre, el padrino de una nieta en 1811.", estados: { "el padrino": ["probable", "loscos"] } }],
+    ["antonia-gonzalez-penilla", "María Antonia", "m", "González de la Penilla", "", "sebastian-gomez", "", "", { historia: "Era de Piasca. En un bautismo la llaman solo Antonia de la Penilla." }],
+    ["antonio-velarde-lomena", "Antonio", "h", "Velarde", "", "manuela-diez", "", "", { historia: "Era vecino de Lomeña. Un bautismo de 1801 parece decir que {{manuela-diez|Manuela}} y él ya habían muerto. En 1752 había en Lomeña cuatro casas de Velarde, todas nobles. No sabemos si venía de alguna de ellas.", estados: { "si ya habían muerto en 1801": ["probable", "loscos"] } }],
+    ["manuela-diez", "Manuela", "m", "Díez", "", "antonio-velarde-lomena", "", "", { historia: "Vivía en Lomeña con {{antonio-velarde-lomena|Antonio}}. Tuvieron también una hija, Manuela, que se casó en Los Cos con Marcos de Mediavilla." }],
+    ["antonio-alonso-cos", "Antonio", "h", "Alonso", "", "maria-madrid", "", "", { historia: "Era vecino de Los Cos." }],
+    ["maria-madrid", "María", "m", "de la Madrid", "", "antonio-alonso-cos", "", "", { historia: "Era vecina de Los Cos. Alguna vez la escriben de la Madriz." }]
+  ]);
 })();
