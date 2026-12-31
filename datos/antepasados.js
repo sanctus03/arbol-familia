@@ -136,20 +136,20 @@
     ["alonso-coello-arquellada", "Alonso", "h", CP, "Arquellada", "melchora-serrano", "fernando-coello-vilches", "isabel-arquellada", { firme: "calatrava1862", nac: { fecha: "1682-08-20", lugar: "jaen" }, boda: { fecha: "1697-06-16", lugar: "jaen" }, oficio: { texto: "Caballero veinticuatro de Jaén. Señor de Pozo Ancho", ...AF }, historia: "Se casó con 14 años. Hizo testamento en 1749. En 1709 fue alcalde de la Santa Hermandad por los nobles.", estados: { "veinticuatro de Jaén": ["confirmado por documento", "calatrava1862"] } }],
     ["melchora-serrano", "Melchora", "m", "Serrano", "Contreras", "alonso-coello-arquellada", "alonso-serrano", "leonor-contreras-torres", { firme: "calatrava1862", lugares: ["arjonilla"], historia: "Nació en Arjonilla. Por su familia llegaron allí los Coello. Murió antes de 1749.", estados: { "los Coello en Arjonilla": ["probable", "arjonilla"] } }]
   ]);
-  // Los Roldán de La Gomera: un texto sobre el apellido, que no enseña las partidas
-  grupo("probable", "roldan", [
+  // Los Roldán de La Gomera: estudio de 1928 del cronista de la isla, con los libros parroquiales
+  grupo("confirmado por documento", "estudio1928", [
     ["sebastian-roldan-manzano", "Sebastián", "h", "Roldán", "Manzano", "francisca-peraza", "sebastian-roldan-arvelo-hijo", "josefa-manzano", { apellidos: "Roldán del Manzano", lugares: ["gomera"], oficio: { texto: "Escribano público y mayor del Cabildo de La Gomera" } }],
-    ["francisca-peraza", "Francisca Teresa", "m", "Peraza de Ayala", "", "sebastian-roldan-manzano", "juan-febles", "leonor-peraza", { historia: "El texto deja su apellido en una P. Lo completamos con el segundo apellido de su hijo {{jose-maria-roldan|José María}}." }],
-    ["sebastian-roldan-arvelo-hijo", "Sebastián", "h", "Roldán", "Arvelo", "josefa-manzano", "sebastian-roldan-arvelo", "maria-manuel", { apellidos: "Roldán de Arvelo", boda: { fecha: "1719", lugar: "hermigua" }, historia: "Se llamaba igual que su padre." }],
+    ["francisca-peraza", "Francisca Teresa", "m", "Peraza de Ayala", "", "sebastian-roldan-manzano", "juan-febles", "leonor-peraza", { historia: "Un estudio la llama solo Peraza. Lo completamos con el segundo apellido de su hijo {{jose-maria-roldan|José María}}." }],
+    ["sebastian-roldan-arvelo-hijo", "Sebastián", "h", "Roldán", "Arvelo", "josefa-manzano", "sebastian-roldan-arvelo", "maria-manuel", { apellidos: "Roldán de Arvelo", boda: { fecha: "1719", lugar: "hermigua" }, historia: "Se llamaba igual que su padre. Cuando se quedó viudo se hizo fraile dominico. Murió en el convento de Hermigua." }],
     ["josefa-manzano", "Josefa", "m", "Manzano del Castillo", "", "sebastian-roldan-arvelo-hijo", "lorenzo-manzano", "catalina-rios"],
-    ["juan-febles", "Juan", "h", "Febles", "Espinosa", "leonor-peraza", "", "", { historia: "Su familia venía de la isla de El Hierro." }],
-    ["leonor-peraza", "Leonor", "m", "Peraza", "", "juan-febles", "", "", { historia: "Su familia venía de la isla de El Hierro." }],
-    ["sebastian-roldan-arvelo", "Sebastián", "h", "Roldán", "Arvelo", "maria-manuel", "", "", { apellidos: "Roldán de Arvelo", boda: { fecha: "1674-12-02", lugar: "hermigua" }, historia: "Es el Roldán más antiguo que conocemos en La Gomera." }],
-    ["maria-manuel", "María", "m", "Manuel", "", "sebastian-roldan-arvelo", "antonio-fernandez-mendez", "francisca-manuel", { historia: "Manuel era su apellido, el mismo de su madre." }],
+    ["juan-febles", "Juan", "h", "Febles", "Espinosa", "leonor-peraza", "", "", { boda: { fecha: "1723" }, historia: "Su familia venía de la isla de El Hierro." }],
+    ["leonor-peraza", "Leonor", "m", "Peraza", "", "juan-febles", "", "", { boda: { fecha: "1723" }, lugares: ["gomera"], historia: "Los Peraza de Ayala eran una familia antigua de La Gomera." }],
+    ["sebastian-roldan-arvelo", "Sebastián", "h", "Roldán", "Arvelo", "maria-manuel", "", "", { apellidos: "Roldán de Arvelo", nac: { fecha: "1648", aprox: true, estado: "confirmado por documento", fuente: "padron1680" }, boda: { fecha: "1674-12-02", lugar: "hermigua" }, historia: "Es el Roldán más antiguo que conocemos en La Gomera. En 1680 tenía 32 años y vivía en Hermigua con {{maria-manuel|María}}, tres niños pequeños y una criada. Los niños eran Juan, Francisco y Baltasar. {{sebastian-roldan-arvelo-hijo|Sebastián}} aún no había nacido.", estados: { "el censo de 1680": ["confirmado por documento", "padron1680"] } }],
+    ["maria-manuel", "María", "m", "Manuel", "", "sebastian-roldan-arvelo", "antonio-fernandez-mendez", "francisca-manuel", { nac: { fecha: "1645", aprox: true, estado: "confirmado por documento", fuente: "padron1680" }, lugares: ["hermigua"], historia: "Manuel era su apellido, el mismo de su madre. En 1680 tenía 35 años." }],
     ["lorenzo-manzano", "Lorenzo", "h", "Manzano", "", "catalina-rios"],
     ["catalina-rios", "Catalina", "m", "Ríos", "", "lorenzo-manzano", "", "", { apellidos: "de los Ríos" }],
-    ["antonio-fernandez-mendez", "Antonio", "h", "Fernández", "Méndez", "francisca-manuel", "", "", { apellidos: "Fernández Méndez", oficio: { texto: "Capitán" } }],
-    ["francisca-manuel", "Francisca", "m", "Manuel", "", "antonio-fernandez-mendez"]
+    ["antonio-fernandez-mendez", "Antonio", "h", "Fernández", "Méndez", "francisca-manuel", "", "", { apellidos: "Fernández Méndez", oficio: { texto: "Capitán" }, notaVida: "Es probable que ya hubiera muerto en 1680.", estados: { "que hubiera muerto en 1680": ["probable", "padron1680"] } }],
+    ["francisca-manuel", "Francisca", "m", "Manuel", "", "antonio-fernandez-mendez", "", "", { nac: { fecha: "1628", aprox: true, estado: "probable", fuente: "padron1680" }, lugares: ["hermigua"], historia: "En 1680 vivía en Hermigua una Francisca Manuel, viuda, de 52 años. Seguramente es ella.", estados: { "la viuda de 1680": ["probable", "padron1680"] } }]
   ]);
 
   grupo("probable", "aficionados", [
@@ -161,10 +161,10 @@
     ["concepcion-roldan", "María Concepción", "m", "Roldán", "González", "jose-maria-mora", "sebastian-roldan", "catalina-gonzalez", { nac: { fecha: "1816", lugar: "vallehermoso" }, def: { fecha: "1896-08-11" } }],
     ["francisco-mora", "Francisco", "h", "Mora", "Fernández", "candelaria-mora", "", "", { historia: "Lo da un solo árbol." }],
     ["candelaria-mora", "María Candelaria", "m", "Mora", "Salazar", "francisco-mora", "", "", { historia: "La da un solo árbol." }],
-    ["sebastian-roldan", "Sebastián", "h", "Roldán", "Castilla", "catalina-gonzalez", "jose-maria-roldan", "manuela-castilla", { nac: { fecha: "1785", lugar: "vallehermoso" }, def: { fecha: "1861" }, boda: { fecha: "1804-06-07" } }],
-    ["catalina-gonzalez", "Catalina", "m", "González", "", "sebastian-roldan", "", "", { historia: "Un árbol la llama González Fernández Manrique de Lara." }],
-    ["jose-maria-roldan", "José María", "h", "Roldán", "Peraza de Ayala", "manuela-castilla", "sebastian-roldan-manzano", "francisca-peraza", { lugares: ["gomera"], oficio: { texto: "Regidor y alcalde mayor de La Gomera, elegido en 1803", estado: "probable", fuente: "roldan" }, historia: "Los árboles y el texto sobre los Roldán coinciden en sus dos apellidos, en la isla y en la época. Falta un papel que diga que es el mismo.", estados: { "padres": ["probable", "roldan"], "lugares": ["probable", "roldan"] } }],
-    ["manuela-castilla", "María Manuela", "m", "Castilla", "Armas", "jose-maria-roldan"],
+    ["sebastian-roldan", "Sebastián", "h", "Roldán", "Castilla", "catalina-gonzalez", "jose-maria-roldan", "manuela-castilla", { firme: "estudio1928", enlace: "probable", nac: { fecha: "1785", lugar: "vallehermoso", estado: "probable", fuente: "aficionados" }, def: { fecha: "1861", estado: "probable", fuente: "aficionados" }, boda: { fecha: "1804-06-07", estado: "probable", fuente: "aficionados" }, historia: "Un estudio de 1928 confirma a sus padres y a su mujer. Luego se casó otra vez, con Francisca Mora y Mora. No nombra a su hija {{concepcion-roldan|Concepción}}, y por eso ese enlace sigue como probable." }],
+    ["catalina-gonzalez", "Catalina", "m", "González", "Fernández", "sebastian-roldan", "", "", { firme: "estudio1928", enlace: "probable", historia: "Un árbol la llama González Fernández Manrique de Lara." }],
+    ["jose-maria-roldan", "José María", "h", "Roldán", "Peraza de Ayala", "manuela-castilla", "sebastian-roldan-manzano", "francisca-peraza", { firme: "estudio1928", lugares: ["gomera"], oficio: { texto: "Regidor y alcalde mayor de La Gomera, elegido en 1803" }, historia: "Lo eligieron en diciembre de 1803, en unas elecciones muy reñidas. Su hermano Domingo había sido alcalde mayor en 1798." }],
+    ["manuela-castilla", "María Manuela", "m", "Castilla", "Armas", "jose-maria-roldan", "", "", { firme: "estudio1928", historia: "Era hija de un capitán." }],
     ["miguel-trujillo", "Miguel", "h", "Trujillo", "Mora", "emilia-grasso", "lorenzo-trujillo", "maria-mora", { firme: "nobiliario", enlace: "probable", boda: { fecha: "1852-01-03", lugar: "hermigua", estado: "probable", fuente: "aficionados" }, oficio: { texto: "Propietario", estado: "probable", fuente: "aficionados" }, historia: "Una genealogía impresa en 1956 confirma a sus padres y a su mujer. De sus hijos nombra a Francisco, Isabel, Margarita, Carlota y Lorenzo, pero no a {{catalina-trujillo|Catalina}}. Por eso ese enlace sigue como probable." }],
     ["emilia-grasso", "Emilia", "m", "Grasso", "Borsone", "miguel-trujillo", "francisco-grasso", "ana-borsone", { firme: "nobiliario", enlace: "probable", lugares: ["hermigua"], historia: "Su familia venía de Génova. El segundo apellido sale como Borsona, Borsone o Bruzón, según quién lo escriba.", estados: { "lugares": ["probable", "aficionados"] } }],
     ["lorenzo-trujillo", "Lorenzo", "h", "Trujillo", "Fernández", "maria-mora", "jose-maria-trujillo", "luz-fernandez", { firme: "nobiliario", boda: { fecha: "1823-03-03", lugar: "hermigua" }, oficio: { texto: "Capitán de milicias de Canarias y alcalde mayor de La Gomera en 1824" }, historia: "En 1835 fue también alcalde de Hermigua." }],
@@ -731,6 +731,19 @@
     ["maria-madrid", "María", "m", "de la Madrid", "", "antonio-alonso-cos", "", "", { historia: "Era vecina de Los Cos. Alguna vez la escriben de la Madriz." }]
   ]);
 
+  // Hermanos Velarde y Mora, añadidos el 31 de diciembre de 2026 con el sí de Santiago
+  grupo("confirmado por documento", "vendejo1785", [
+    ["juan-velarde-diez", "Juan", "h", "Velarde", "Díez", "", "antonio-velarde-lomena", "manuela-diez", { lugares: ["cantabria"], boda: { fecha: "1785-02-05", lugar: "cantabria" }, historia: "Era hermano de {{jose-velarde-diez|José}}. Se casó en Vendejo con Josefa Pérez, que era de allí. Los padres de ella eran Manuel Pérez y Juana Fuente, y ya habían muerto." }]
+  ]);
+  grupo("confirmado por documento", "loscos", [
+    ["mariano-velarde-alonso", "Mariano", "h", "Velarde", "Alonso", "", "jose-velarde-diez", "maria-alonso-madrid", { lugares: ["cantabria"], notaVida: "Nació en 1795 o en 1797 y murió antes de diciembre de 1858.", historia: "Era de Los Cos. Hay dos bautismos que pueden ser el suyo. Se casó con Catalina de Rábago y tuvieron un hijo, Felipe, que vivía en Lerones.", estados: { "su mujer y su hijo": ["confirmado por documento", "lerones1861"], "murió antes de 1858": ["confirmado por documento", "lerones1861"] } }]
+  ]);
+  grupo("confirmado por documento", "moracuba", [
+    ["jose-mora-fernandez", "José", "h", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], def: { fecha: "1813-08-06" }, historia: "Se fue a Cuba y vivió primero en Camarones. Se casó con María de la Candelaria González de Arbelo, nacida en 1764. Hizo testamento en mayo de 1813 y murió en Santa Clara. Su hijo Joaquín nació en 1786.", estados: { "padres": ["probable", "moracuba"] } }],
+    ["gaspar-mora-fernandez", "Gaspar", "h", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], historia: "Sale en un estudio sobre los Mora que se fueron a Cuba.", estados: { "padres": ["probable", "moracuba"] } }],
+    ["francisca-mora-fernandez", "Francisca", "m", "Mora", "Fernández de Salazar", "", "jose-mora-salazar", "catalina-fernandez-salazar", { lugares: ["vallehermoso"], historia: "También la llamaban Francisca de Paula. Sale en un estudio sobre los Mora que se fueron a Cuba.", estados: { "padres": ["probable", "moracuba"] } }]
+  ]);
+
   // Añadidos el 31 de diciembre de 2026 con el sí de Santiago: solo los que salen en un papel
   // José Pérez de Herrasti y los Vasco: anuario de 1888
   grupo("confirmado por documento", "anales1888", [
@@ -855,8 +868,8 @@
   grupo("confirmado por documento", "viudedad1880", [
     ["francisco-mora-peraza", "Francisco", "h", "Mora", "", "maria-josefa-orejon", "", "", {"lugares":["hermigua"],"oficio":{"texto":"Teniente capitán"}}],
     ["maria-josefa-orejon", "María Josefa", "m", "Orejón", "Peraza", "francisco-mora-peraza", "", "", {"lugares":["hermigua"]}],
-    ["jose-mora-salazar", "José", "h", "Mora", "", "catalina-fernandez-salazar", "", "", {"lugares":["hermigua"],"oficio":{"texto":"Capitán"}}],
-    ["catalina-fernandez-salazar", "Catalina", "m", "Fernández", "Salazar", "jose-mora-salazar", "", "", {"lugares":["hermigua"]}],
+    ["jose-mora-salazar", "José", "h", "Mora", "", "catalina-fernandez-salazar", "", "", {"lugares":["vallehermoso"],"oficio":{"texto":"Capitán"},"historia":"Un estudio cubano dice que {{catalina-fernandez-salazar|Catalina}} y él eran de Vallehermoso y que allí vivían.","estados":{"Vallehermoso":["probable","moracuba"],"lugares":["probable","moracuba"]}}],
+    ["catalina-fernandez-salazar", "Catalina", "m", "Fernández", "Salazar", "jose-mora-salazar", "", "", {"lugares":["vallehermoso"],"estados":{"lugares":["probable","moracuba"]}}],
     ["domingo-mora-fernandez", "Domingo", "h", "Mora", "Fernández", "", "domingo-mora-orejon", "josefa-mora-salazar", {"nac":{"fecha":"1794-04-16","lugar":"hermigua"},"def":{"fecha":"1879","aprox":true},"lugares":["tenerife"],"oficio":{"texto":"Doctor"},"historia":"Era hermano de {{maria-mora|María}}. Vivía en Santa Cruz de Tenerife. Se casó con María Concepción Moriarty y no tuvieron hijos. Ella pidió una pensión, y en esos papeles está su partida de bautismo."}]
   ]);
 })();

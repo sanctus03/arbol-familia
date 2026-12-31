@@ -413,6 +413,10 @@ FAMILIA.fuentes = {
   pulgar: "«Hernán Pérez del Pulgar, el de las Hazañas», de Francisco Martínez de la Rosa, 1834",
   abarca: "«Anales históricos de los reyes de Aragón», de Pedro Abarca, 1684",
   comillas: "«Un pezzo di Roma a Madrid», de Henar Pizarro Llorente, Universidad Pontificia Comillas, 2014",
+  estudio1928: "«Antecedentes sobre las familias gomeras», de Luis Fernández Pérez, cronista de La Gomera, Revista de Historia, octubre de 1928",
+  padron1680: "padrones de La Gomera de 1680, copiados por José Antonio Cebrián Latasa, Archivo Diocesano de La Laguna",
+  moracuba: "papeles sobre los Mora de Francisco Xavier de Santa Cruz y Mallén, hacia 1946",
+  lerones1861: "libro de bautismos de Lerones, 1858 y 1861, Diócesis de Santander",
   inquisicion1773: "ficha del proceso INQ-077.006 de la Inquisición de Canarias, 1773-1774, El Museo Canario",
   vendejo1785: "libro de matrimonios de Vendejo, boda del 5 de febrero de 1785, Diócesis de Santander",
   cardenales: "«The Cardinals of the Holy Roman Church», de Salvador Miranda"
